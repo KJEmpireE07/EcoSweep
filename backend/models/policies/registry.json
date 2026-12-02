@@ -1,0 +1,1171 @@
+{
+  "policies": {
+    "pol_20261129_212634_9bf97bdd_1cfe": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261129_212634_9bf97bdd_1cfe\\q_table_final.json",
+      "created_at": "2026-11-29T21:26:34.228858+00:00",
+      "criteria_failures": [],
+      "criteria_passed": true,
+      "env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+      "evaluated_checkpoint_sha256": "9d940506f569b7c9a429cb220e6cf8be5015cc436c2e6cb95b6c3c8d0c4445e8",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+      "evaluation_history": [
+        {
+          "criteria_failures": [],
+          "criteria_passed": true,
+          "evaluated_checkpoint_sha256": "9d940506f569b7c9a429cb220e6cf8be5015cc436c2e6cb95b6c3c8d0c4445e8",
+          "evaluated_env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+          "evaluation_job_id": "eval_20261130_062357_b04151",
+          "evaluation_metrics": {
+            "avg_charging_actions": 2.43,
+            "avg_distance_m": 1330.1163,
+            "avg_final_battery": 48.8899,
+            "avg_reward": -15.28,
+            "avg_steps": 111.98,
+            "battery_depletion_rate": 0.13,
+            "completion_rate": 0.83,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 13,
+              "max_steps_reached": 4
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 13,
+              "COMPLETED": 83,
+              "FAILED": 4
+            },
+            "std_charging_actions": 1.6927,
+            "std_distance_m": 466.9222,
+            "std_final_battery": 20.4816,
+            "std_reward": 75.8423,
+            "std_steps": 34.1224
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-11-30T06:24:17.455039+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261129_212634_9bf97bdd_1cfe\\eval_20261130_062357_b04151"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 2.43,
+        "avg_distance_m": 1330.1163,
+        "avg_final_battery": 48.8899,
+        "avg_reward": -15.28,
+        "avg_steps": 111.98,
+        "battery_depletion_rate": 0.13,
+        "completion_rate": 0.83,
+        "episodes": 100,
+        "failure_reason_breakdown": {
+          "battery_depleted": 13,
+          "max_steps_reached": 4
+        },
+        "status_counts": {
+          "BATTERY_DEPLETED": 13,
+          "COMPLETED": 83,
+          "FAILED": 4
+        },
+        "std_charging_actions": 1.6927,
+        "std_distance_m": 466.9222,
+        "std_final_battery": 20.4816,
+        "std_reward": 75.8423,
+        "std_steps": 34.1224
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-11-30T06:24:17.455039+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261129_212634_9bf97bdd_1cfe\\eval_20261130_062357_b04151",
+      "policy_id": "pol_20261129_212634_9bf97bdd_1cfe",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "APPROVED",
+      "training_config": {
+        "alpha": 0.1,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-11-30T06:27:36.546958+00:00"
+    },
+    "pol_20261130_090415_9bf97bdd_69bf": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261130_090415_9bf97bdd_69bf\\q_table_final.json",
+      "created_at": "2026-11-30T09:04:15.832316+00:00",
+      "criteria_failures": [],
+      "criteria_passed": null,
+      "env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+      "evaluated_checkpoint_sha256": null,
+      "evaluated_compatibility": null,
+      "evaluated_env_fingerprint": null,
+      "evaluation_history": [],
+      "evaluation_metrics": null,
+      "evaluation_status": "not_evaluated",
+      "evaluation_timestamp": null,
+      "latest_result_dir": null,
+      "policy_id": "pol_20261130_090415_9bf97bdd_69bf",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "FAILED",
+      "training_config": {
+        "alpha": 0.1001,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "cancelled",
+      "updated_at": "2026-11-30T09:04:23.623431+00:00"
+    },
+    "pol_20261130_093105_371bf304_b038": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261130_093105_371bf304_b038\\q_table_final.json",
+      "created_at": "2026-11-30T09:31:05.633487+00:00",
+      "criteria_failures": [
+        "Completion rate 0.0300 < minimum required 0.7500.",
+        "Battery depletion rate 0.9100 > maximum allowed 0.2000."
+      ],
+      "criteria_passed": false,
+      "env_fingerprint": "371bf304a030ee27e69e3bf44a2956225f40063b21a91a63d9f06ce15e9797b3",
+      "evaluated_checkpoint_sha256": "961a3cf82b6a4f6259043b6053e446dc9bd0e8bc7adb24ec1cc3cff6b5b5f27e",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "371bf304a030ee27e69e3bf44a2956225f40063b21a91a63d9f06ce15e9797b3",
+      "evaluation_history": [
+        {
+          "criteria_failures": [
+            "Completion rate 0.0300 < minimum required 0.7500.",
+            "Battery depletion rate 0.9100 > maximum allowed 0.2000."
+          ],
+          "criteria_passed": false,
+          "evaluated_checkpoint_sha256": "961a3cf82b6a4f6259043b6053e446dc9bd0e8bc7adb24ec1cc3cff6b5b5f27e",
+          "evaluated_env_fingerprint": "371bf304a030ee27e69e3bf44a2956225f40063b21a91a63d9f06ce15e9797b3",
+          "evaluation_job_id": "eval_20261130_093711_4390a0",
+          "evaluation_metrics": {
+            "avg_charging_actions": 1.13,
+            "avg_distance_m": 1462.9462,
+            "avg_final_battery": 4.6269,
+            "avg_reward": -146.98,
+            "avg_steps": 128.91,
+            "battery_depletion_rate": 0.91,
+            "completion_rate": 0.03,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 91,
+              "max_steps_reached": 6
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 91,
+              "COMPLETED": 3,
+              "FAILED": 6
+            },
+            "std_charging_actions": 2.1756,
+            "std_distance_m": 569.6475,
+            "std_final_battery": 14.1133,
+            "std_reward": 51.7434,
+            "std_steps": 45.4724
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-11-30T09:37:31.846708+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_093105_371bf304_b038\\eval_20261130_093711_4390a0"
+        },
+        {
+          "criteria_failures": [
+            "Completion rate 0.0300 < minimum required 0.7500.",
+            "Battery depletion rate 0.9100 > maximum allowed 0.2000."
+          ],
+          "criteria_passed": false,
+          "evaluated_checkpoint_sha256": "961a3cf82b6a4f6259043b6053e446dc9bd0e8bc7adb24ec1cc3cff6b5b5f27e",
+          "evaluated_env_fingerprint": "371bf304a030ee27e69e3bf44a2956225f40063b21a91a63d9f06ce15e9797b3",
+          "evaluation_job_id": "eval_20261130_095036_9c8517",
+          "evaluation_metrics": {
+            "avg_charging_actions": 1.13,
+            "avg_distance_m": 1462.9462,
+            "avg_final_battery": 4.6269,
+            "avg_reward": -146.98,
+            "avg_steps": 128.91,
+            "battery_depletion_rate": 0.91,
+            "completion_rate": 0.03,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 91,
+              "max_steps_reached": 6
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 91,
+              "COMPLETED": 3,
+              "FAILED": 6
+            },
+            "std_charging_actions": 2.1756,
+            "std_distance_m": 569.6475,
+            "std_final_battery": 14.1133,
+            "std_reward": 51.7434,
+            "std_steps": 45.4724
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-11-30T09:50:56.834890+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_093105_371bf304_b038\\eval_20261130_095036_9c8517"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 1.13,
+        "avg_distance_m": 1462.9462,
+        "avg_final_battery": 4.6269,
+        "avg_reward": -146.98,
+        "avg_steps": 128.91,
+        "battery_depletion_rate": 0.91,
+        "completion_rate": 0.03,
+        "episodes": 100,
+        "failure_reason_breakdown": {
+          "battery_depleted": 91,
+          "max_steps_reached": 6
+        },
+        "status_counts": {
+          "BATTERY_DEPLETED": 91,
+          "COMPLETED": 3,
+          "FAILED": 6
+        },
+        "std_charging_actions": 2.1756,
+        "std_distance_m": 569.6475,
+        "std_final_battery": 14.1133,
+        "std_reward": 51.7434,
+        "std_steps": 45.4724
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-11-30T09:50:56.834890+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_093105_371bf304_b038\\eval_20261130_095036_9c8517",
+      "policy_id": "pol_20261130_093105_371bf304_b038",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "TRAINED",
+      "training_config": {
+        "alpha": 0.3301,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-11-30T09:50:56.850887+00:00"
+    },
+    "pol_20261130_094249_371bf304_e8c6": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261130_094249_371bf304_e8c6\\q_table_final.json",
+      "created_at": "2026-11-30T09:42:49.320539+00:00",
+      "criteria_failures": [],
+      "criteria_passed": true,
+      "env_fingerprint": "371bf304a030ee27e69e3bf44a2956225f40063b21a91a63d9f06ce15e9797b3",
+      "evaluated_checkpoint_sha256": "448cdff07523b1f95b82a3221680d7e5da2511688db9ea3f36b7198898c5aa7d",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "371bf304a030ee27e69e3bf44a2956225f40063b21a91a63d9f06ce15e9797b3",
+      "evaluation_history": [
+        {
+          "criteria_failures": [],
+          "criteria_passed": true,
+          "evaluated_checkpoint_sha256": "448cdff07523b1f95b82a3221680d7e5da2511688db9ea3f36b7198898c5aa7d",
+          "evaluated_env_fingerprint": "371bf304a030ee27e69e3bf44a2956225f40063b21a91a63d9f06ce15e9797b3",
+          "evaluation_job_id": "eval_20261130_094646_d9aa76",
+          "evaluation_metrics": {
+            "avg_charging_actions": 1.07,
+            "avg_distance_m": 1050.1559,
+            "avg_final_battery": 36.9229,
+            "avg_reward": 16.7,
+            "avg_steps": 87.95,
+            "battery_depletion_rate": 0.0,
+            "completion_rate": 1.0,
+            "episodes": 100,
+            "failure_reason_breakdown": {},
+            "status_counts": {
+              "COMPLETED": 100
+            },
+            "std_charging_actions": 0.3242,
+            "std_distance_m": 125.7848,
+            "std_final_battery": 8.0524,
+            "std_reward": 19.8462,
+            "std_steps": 9.8309
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-11-30T09:47:06.073976+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_094249_371bf304_e8c6\\eval_20261130_094646_d9aa76"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 1.07,
+        "avg_distance_m": 1050.1559,
+        "avg_final_battery": 36.9229,
+        "avg_reward": 16.7,
+        "avg_steps": 87.95,
+        "battery_depletion_rate": 0.0,
+        "completion_rate": 1.0,
+        "episodes": 100,
+        "failure_reason_breakdown": {},
+        "status_counts": {
+          "COMPLETED": 100
+        },
+        "std_charging_actions": 0.3242,
+        "std_distance_m": 125.7848,
+        "std_final_battery": 8.0524,
+        "std_reward": 19.8462,
+        "std_steps": 9.8309
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-11-30T09:47:06.073976+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_094249_371bf304_e8c6\\eval_20261130_094646_d9aa76",
+      "policy_id": "pol_20261130_094249_371bf304_e8c6",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "APPROVED",
+      "training_config": {
+        "alpha": 0.1501,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 0.1,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-11-30T09:47:28.707462+00:00"
+    },
+    "pol_20261130_100933_fc467113_78ad": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261130_100933_fc467113_78ad\\q_table_final.json",
+      "created_at": "2026-11-30T10:09:33.878234+00:00",
+      "criteria_failures": [
+        "Completion rate 0.0200 < minimum required 0.7500."
+      ],
+      "criteria_passed": false,
+      "env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+      "evaluated_checkpoint_sha256": "bbcc9c5e4ccb0e96fd56227077c495627c990913e3ac061941cd642f22b232f2",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+      "evaluation_history": [
+        {
+          "criteria_failures": [
+            "Completion rate 0.0200 < minimum required 0.7500."
+          ],
+          "criteria_passed": false,
+          "evaluated_checkpoint_sha256": "bbcc9c5e4ccb0e96fd56227077c495627c990913e3ac061941cd642f22b232f2",
+          "evaluated_env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+          "evaluation_job_id": "eval_20261130_101417_98d8fa",
+          "evaluation_metrics": {
+            "avg_charging_actions": 4.97,
+            "avg_distance_m": 2349.2315,
+            "avg_final_battery": 25.6016,
+            "avg_reward": -108.35,
+            "avg_steps": 221.14,
+            "battery_depletion_rate": 0.18,
+            "completion_rate": 0.02,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 18,
+              "max_steps_reached": 80
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 18,
+              "COMPLETED": 2,
+              "FAILED": 80
+            },
+            "std_charging_actions": 2.3977,
+            "std_distance_m": 581.9107,
+            "std_final_battery": 14.2547,
+            "std_reward": 50.9889,
+            "std_steps": 58.7037
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-11-30T10:14:41.906867+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_100933_fc467113_78ad\\eval_20261130_101417_98d8fa"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 4.97,
+        "avg_distance_m": 2349.2315,
+        "avg_final_battery": 25.6016,
+        "avg_reward": -108.35,
+        "avg_steps": 221.14,
+        "battery_depletion_rate": 0.18,
+        "completion_rate": 0.02,
+        "episodes": 100,
+        "failure_reason_breakdown": {
+          "battery_depleted": 18,
+          "max_steps_reached": 80
+        },
+        "status_counts": {
+          "BATTERY_DEPLETED": 18,
+          "COMPLETED": 2,
+          "FAILED": 80
+        },
+        "std_charging_actions": 2.3977,
+        "std_distance_m": 581.9107,
+        "std_final_battery": 14.2547,
+        "std_reward": 50.9889,
+        "std_steps": 58.7037
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-11-30T10:14:41.906867+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_100933_fc467113_78ad\\eval_20261130_101417_98d8fa",
+      "policy_id": "pol_20261130_100933_fc467113_78ad",
+      "rejected_at": "2026-11-30T10:19:21.201108+00:00",
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "REJECTED",
+      "training_config": {
+        "alpha": 0.2501,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 0.1,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-11-30T10:19:21.201108+00:00"
+    },
+    "pol_20261130_102203_fc467113_22a5": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261130_102203_fc467113_22a5\\q_table_final.json",
+      "created_at": "2026-11-30T10:22:03.332700+00:00",
+      "criteria_failures": [
+        "Completion rate 0.0000 < minimum required 0.7500.",
+        "Battery depletion rate 0.6800 > maximum allowed 0.2000."
+      ],
+      "criteria_passed": false,
+      "env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+      "evaluated_checkpoint_sha256": "7c1ccbc2bf06393bd0404a32ff03a227a1e528ac80af85bd9c2b2176077f23c9",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+      "evaluation_history": [
+        {
+          "criteria_failures": [
+            "Completion rate 0.0000 < minimum required 0.7500.",
+            "Battery depletion rate 0.6800 > maximum allowed 0.2000."
+          ],
+          "criteria_passed": false,
+          "evaluated_checkpoint_sha256": "7c1ccbc2bf06393bd0404a32ff03a227a1e528ac80af85bd9c2b2176077f23c9",
+          "evaluated_env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+          "evaluation_job_id": "eval_20261130_102704_bff740",
+          "evaluation_metrics": {
+            "avg_charging_actions": 3.62,
+            "avg_distance_m": 2153.7958,
+            "avg_final_battery": 9.1414,
+            "avg_reward": -194.74,
+            "avg_steps": 175.13,
+            "battery_depletion_rate": 0.68,
+            "completion_rate": 0.0,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 68,
+              "max_steps_reached": 32
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 68,
+              "FAILED": 32
+            },
+            "std_charging_actions": 3.4023,
+            "std_distance_m": 893.4524,
+            "std_final_battery": 15.769,
+            "std_reward": 68.7363,
+            "std_steps": 68.3837
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-11-30T10:27:27.263372+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_102203_fc467113_22a5\\eval_20261130_102704_bff740"
+        },
+        {
+          "criteria_failures": [
+            "Completion rate 0.0000 < minimum required 0.7500.",
+            "Battery depletion rate 0.6800 > maximum allowed 0.2000."
+          ],
+          "criteria_passed": false,
+          "evaluated_checkpoint_sha256": "7c1ccbc2bf06393bd0404a32ff03a227a1e528ac80af85bd9c2b2176077f23c9",
+          "evaluated_env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+          "evaluation_job_id": "eval_20261130_104056_619a11",
+          "evaluation_metrics": {
+            "avg_charging_actions": 3.62,
+            "avg_distance_m": 2153.7958,
+            "avg_final_battery": 9.1414,
+            "avg_reward": -194.74,
+            "avg_steps": 175.13,
+            "battery_depletion_rate": 0.68,
+            "completion_rate": 0.0,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 68,
+              "max_steps_reached": 32
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 68,
+              "FAILED": 32
+            },
+            "std_charging_actions": 3.4023,
+            "std_distance_m": 893.4524,
+            "std_final_battery": 15.769,
+            "std_reward": 68.7363,
+            "std_steps": 68.3837
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-11-30T10:41:17.271787+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_102203_fc467113_22a5\\eval_20261130_104056_619a11"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 3.62,
+        "avg_distance_m": 2153.7958,
+        "avg_final_battery": 9.1414,
+        "avg_reward": -194.74,
+        "avg_steps": 175.13,
+        "battery_depletion_rate": 0.68,
+        "completion_rate": 0.0,
+        "episodes": 100,
+        "failure_reason_breakdown": {
+          "battery_depleted": 68,
+          "max_steps_reached": 32
+        },
+        "status_counts": {
+          "BATTERY_DEPLETED": 68,
+          "FAILED": 32
+        },
+        "std_charging_actions": 3.4023,
+        "std_distance_m": 893.4524,
+        "std_final_battery": 15.769,
+        "std_reward": 68.7363,
+        "std_steps": 68.3837
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-11-30T10:41:17.271787+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261130_102203_fc467113_22a5\\eval_20261130_104056_619a11",
+      "policy_id": "pol_20261130_102203_fc467113_22a5",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "TRAINED",
+      "training_config": {
+        "alpha": 0.1501,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 0.1,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-11-30T10:41:17.286196+00:00"
+    },
+    "pol_20261130_103853_fc467113_03d1": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261130_103853_fc467113_03d1\\q_table_final.json",
+      "created_at": "2026-11-30T10:38:53.273053+00:00",
+      "criteria_failures": [],
+      "criteria_passed": null,
+      "env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+      "evaluated_checkpoint_sha256": null,
+      "evaluated_compatibility": null,
+      "evaluated_env_fingerprint": null,
+      "evaluation_history": [],
+      "evaluation_metrics": null,
+      "evaluation_status": "not_evaluated",
+      "evaluation_timestamp": null,
+      "latest_result_dir": null,
+      "policy_id": "pol_20261130_103853_fc467113_03d1",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "FAILED",
+      "training_config": {
+        "alpha": 0.2601,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "cancelled",
+      "updated_at": "2026-11-30T10:40:37.371535+00:00"
+    },
+    "pol_20261201_111357_9bf97bdd_babd": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261201_111357_9bf97bdd_babd\\q_table_final.json",
+      "created_at": "2026-12-01T11:13:57.061315+00:00",
+      "criteria_failures": [],
+      "criteria_passed": null,
+      "env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+      "evaluated_checkpoint_sha256": null,
+      "evaluated_compatibility": null,
+      "evaluated_env_fingerprint": null,
+      "evaluation_history": [],
+      "evaluation_metrics": null,
+      "evaluation_status": "not_evaluated",
+      "evaluation_timestamp": null,
+      "latest_result_dir": null,
+      "policy_id": "pol_20261201_111357_9bf97bdd_babd",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "FAILED",
+      "training_config": {
+        "alpha": 0.1,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "cancelled",
+      "updated_at": "2026-12-01T11:13:59.863368+00:00"
+    },
+    "pol_20261201_113612_2a6b3548_8115": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261201_113612_2a6b3548_8115\\q_table_final.json",
+      "created_at": "2026-12-01T11:36:12.749264+00:00",
+      "criteria_failures": [],
+      "criteria_passed": null,
+      "env_fingerprint": "2a6b3548ea261cff09acaf7f07efe7888d38f4ec0a807ee3b34a5214914f0df1",
+      "evaluated_checkpoint_sha256": null,
+      "evaluated_compatibility": null,
+      "evaluated_env_fingerprint": null,
+      "evaluation_history": [],
+      "evaluation_metrics": null,
+      "evaluation_status": "not_evaluated",
+      "evaluation_timestamp": null,
+      "latest_result_dir": null,
+      "policy_id": "pol_20261201_113612_2a6b3548_8115",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "FAILED",
+      "training_config": {
+        "alpha": 0.15,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "failed",
+      "updated_at": "2026-12-01T11:40:28.626503+00:00"
+    },
+    "pol_20261201_135114_9bf97bdd_c2fb": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261201_135114_9bf97bdd_c2fb\\q_table_final.json",
+      "created_at": "2026-12-01T13:51:14.041001+00:00",
+      "criteria_failures": [],
+      "criteria_passed": true,
+      "env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+      "evaluated_checkpoint_sha256": "b88975c9cfb26af04d26abe6c34ee1f64827934f2e529c96ef9e98b265420043",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+      "evaluation_history": [
+        {
+          "criteria_failures": [],
+          "criteria_passed": true,
+          "evaluated_checkpoint_sha256": "b88975c9cfb26af04d26abe6c34ee1f64827934f2e529c96ef9e98b265420043",
+          "evaluated_env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+          "evaluation_job_id": "eval_20261201_140829_32dfe3",
+          "evaluation_metrics": {
+            "avg_charging_actions": 2.23,
+            "avg_distance_m": 1339.6609,
+            "avg_final_battery": 43.001,
+            "avg_reward": -27.79,
+            "avg_steps": 111.9,
+            "battery_depletion_rate": 0.14,
+            "completion_rate": 0.84,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 14,
+              "max_steps_reached": 2
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 14,
+              "COMPLETED": 84,
+              "FAILED": 2
+            },
+            "std_charging_actions": 1.5288,
+            "std_distance_m": 393.985,
+            "std_final_battery": 20.9764,
+            "std_reward": 75.8673,
+            "std_steps": 36.6564
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-12-01T14:08:47.836511+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261201_135114_9bf97bdd_c2fb\\eval_20261201_140829_32dfe3"
+        },
+        {
+          "criteria_failures": [],
+          "criteria_passed": true,
+          "evaluated_checkpoint_sha256": "b88975c9cfb26af04d26abe6c34ee1f64827934f2e529c96ef9e98b265420043",
+          "evaluated_env_fingerprint": "9bf97bdd720a8a2647bc43be6af14111b8686a4977d230ddfa67974e31d8b70f",
+          "evaluation_job_id": "eval_20261201_171945_e1a0f1",
+          "evaluation_metrics": {
+            "avg_charging_actions": 2.23,
+            "avg_distance_m": 1339.6609,
+            "avg_final_battery": 43.001,
+            "avg_reward": -27.79,
+            "avg_steps": 111.9,
+            "battery_depletion_rate": 0.14,
+            "completion_rate": 0.84,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 14,
+              "max_steps_reached": 2
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 14,
+              "COMPLETED": 84,
+              "FAILED": 2
+            },
+            "std_charging_actions": 1.5288,
+            "std_distance_m": 393.985,
+            "std_final_battery": 20.9764,
+            "std_reward": 75.8673,
+            "std_steps": 36.6564
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-12-01T17:20:03.488661+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261201_135114_9bf97bdd_c2fb\\eval_20261201_171945_e1a0f1"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 2.23,
+        "avg_distance_m": 1339.6609,
+        "avg_final_battery": 43.001,
+        "avg_reward": -27.79,
+        "avg_steps": 111.9,
+        "battery_depletion_rate": 0.14,
+        "completion_rate": 0.84,
+        "episodes": 100,
+        "failure_reason_breakdown": {
+          "battery_depleted": 14,
+          "max_steps_reached": 2
+        },
+        "status_counts": {
+          "BATTERY_DEPLETED": 14,
+          "COMPLETED": 84,
+          "FAILED": 2
+        },
+        "std_charging_actions": 1.5288,
+        "std_distance_m": 393.985,
+        "std_final_battery": 20.9764,
+        "std_reward": 75.8673,
+        "std_steps": 36.6564
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-12-01T17:20:03.488661+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261201_135114_9bf97bdd_c2fb\\eval_20261201_171945_e1a0f1",
+      "policy_id": "pol_20261201_135114_9bf97bdd_c2fb",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "APPROVED",
+      "training_config": {
+        "alpha": 0.3,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-12-01T17:20:40.608887+00:00"
+    },
+    "pol_20261201_172327_fc467113_c87a": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261201_172327_fc467113_c87a\\q_table_final.json",
+      "created_at": "2026-12-01T17:23:27.135540+00:00",
+      "criteria_failures": [
+        "Completion rate 0.0000 < minimum required 0.7500.",
+        "Battery depletion rate 0.2600 > maximum allowed 0.2000."
+      ],
+      "criteria_passed": false,
+      "env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+      "evaluated_checkpoint_sha256": "b2e8e7e279f91965b5822f8a4beea3c50c0e5d332e3f2194fae6ed0f04ea0d5a",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+      "evaluation_history": [
+        {
+          "criteria_failures": [
+            "Completion rate 0.0000 < minimum required 0.7500.",
+            "Battery depletion rate 0.2600 > maximum allowed 0.2000."
+          ],
+          "criteria_passed": false,
+          "evaluated_checkpoint_sha256": "b2e8e7e279f91965b5822f8a4beea3c50c0e5d332e3f2194fae6ed0f04ea0d5a",
+          "evaluated_env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+          "evaluation_job_id": "eval_20261201_172752_95b810",
+          "evaluation_metrics": {
+            "avg_charging_actions": 5.34,
+            "avg_distance_m": 2502.8293,
+            "avg_final_battery": 22.6226,
+            "avg_reward": -116.5,
+            "avg_steps": 212.62,
+            "battery_depletion_rate": 0.26,
+            "completion_rate": 0.0,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 26,
+              "max_steps_reached": 74
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 26,
+              "FAILED": 74
+            },
+            "std_charging_actions": 3.0894,
+            "std_distance_m": 768.0924,
+            "std_final_battery": 14.9622,
+            "std_reward": 46.489,
+            "std_steps": 64.4271
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-12-01T17:28:18.992774+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261201_172327_fc467113_c87a\\eval_20261201_172752_95b810"
+        },
+        {
+          "criteria_failures": [
+            "Completion rate 0.0000 < minimum required 0.7500.",
+            "Battery depletion rate 0.2600 > maximum allowed 0.2000."
+          ],
+          "criteria_passed": false,
+          "evaluated_checkpoint_sha256": "b2e8e7e279f91965b5822f8a4beea3c50c0e5d332e3f2194fae6ed0f04ea0d5a",
+          "evaluated_env_fingerprint": "fc467113592087a4be9b8d87d50d7bbe61ebbbe3c2fdfed67ae79c705e8f4930",
+          "evaluation_job_id": "eval_20261201_172910_f25ca4",
+          "evaluation_metrics": {
+            "avg_charging_actions": 5.34,
+            "avg_distance_m": 2502.8293,
+            "avg_final_battery": 22.6226,
+            "avg_reward": -116.5,
+            "avg_steps": 212.62,
+            "battery_depletion_rate": 0.26,
+            "completion_rate": 0.0,
+            "episodes": 100,
+            "failure_reason_breakdown": {
+              "battery_depleted": 26,
+              "max_steps_reached": 74
+            },
+            "status_counts": {
+              "BATTERY_DEPLETED": 26,
+              "FAILED": 74
+            },
+            "std_charging_actions": 3.0894,
+            "std_distance_m": 768.0924,
+            "std_final_battery": 14.9622,
+            "std_reward": 46.489,
+            "std_steps": 64.4271
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-12-01T17:29:36.329091+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261201_172327_fc467113_c87a\\eval_20261201_172910_f25ca4"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 5.34,
+        "avg_distance_m": 2502.8293,
+        "avg_final_battery": 22.6226,
+        "avg_reward": -116.5,
+        "avg_steps": 212.62,
+        "battery_depletion_rate": 0.26,
+        "completion_rate": 0.0,
+        "episodes": 100,
+        "failure_reason_breakdown": {
+          "battery_depleted": 26,
+          "max_steps_reached": 74
+        },
+        "status_counts": {
+          "BATTERY_DEPLETED": 26,
+          "FAILED": 74
+        },
+        "std_charging_actions": 3.0894,
+        "std_distance_m": 768.0924,
+        "std_final_battery": 14.9622,
+        "std_reward": 46.489,
+        "std_steps": 64.4271
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-12-01T17:29:36.329091+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261201_172327_fc467113_c87a\\eval_20261201_172910_f25ca4",
+      "policy_id": "pol_20261201_172327_fc467113_c87a",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "TRAINED",
+      "training_config": {
+        "alpha": 0.1,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-12-01T17:29:36.340847+00:00"
+    },
+    "pol_20261201_181917_0ebe572d_933a": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261201_181917_0ebe572d_933a\\q_table_final.json",
+      "created_at": "2026-12-01T18:19:17.202330+00:00",
+      "criteria_failures": [],
+      "criteria_passed": true,
+      "env_fingerprint": "0ebe572dbc08117f9931b597fe0dc26cb32f3a1d322e4e6455258c7f10f774fd",
+      "evaluated_checkpoint_sha256": "25ce84fd274ebd837099d49510fa4d65da88b381e537393c5a1c96873b9dd5a2",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "0ebe572dbc08117f9931b597fe0dc26cb32f3a1d322e4e6455258c7f10f774fd",
+      "evaluation_history": [
+        {
+          "criteria_failures": [],
+          "criteria_passed": true,
+          "evaluated_checkpoint_sha256": "25ce84fd274ebd837099d49510fa4d65da88b381e537393c5a1c96873b9dd5a2",
+          "evaluated_env_fingerprint": "0ebe572dbc08117f9931b597fe0dc26cb32f3a1d322e4e6455258c7f10f774fd",
+          "evaluation_job_id": "eval_20261201_182253_c9cc02",
+          "evaluation_metrics": {
+            "avg_charging_actions": 0.0,
+            "avg_distance_m": 612.0939,
+            "avg_final_battery": 48.7325,
+            "avg_reward": 45.19,
+            "avg_steps": 50.41,
+            "battery_depletion_rate": 0.0,
+            "completion_rate": 1.0,
+            "episodes": 100,
+            "failure_reason_breakdown": {},
+            "status_counts": {
+              "COMPLETED": 100
+            },
+            "std_charging_actions": 0.0,
+            "std_distance_m": 60.3853,
+            "std_final_battery": 4.7774,
+            "std_reward": 10.6176,
+            "std_steps": 4.4656
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-12-01T18:23:04.703657+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261201_181917_0ebe572d_933a\\eval_20261201_182253_c9cc02"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 0.0,
+        "avg_distance_m": 612.0939,
+        "avg_final_battery": 48.7325,
+        "avg_reward": 45.19,
+        "avg_steps": 50.41,
+        "battery_depletion_rate": 0.0,
+        "completion_rate": 1.0,
+        "episodes": 100,
+        "failure_reason_breakdown": {},
+        "status_counts": {
+          "COMPLETED": 100
+        },
+        "std_charging_actions": 0.0,
+        "std_distance_m": 60.3853,
+        "std_final_battery": 4.7774,
+        "std_reward": 10.6176,
+        "std_steps": 4.4656
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-12-01T18:23:04.703657+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261201_181917_0ebe572d_933a\\eval_20261201_182253_c9cc02",
+      "policy_id": "pol_20261201_181917_0ebe572d_933a",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "APPROVED",
+      "training_config": {
+        "alpha": 0.1,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-12-01T18:23:17.364002+00:00"
+    },
+    "pol_20261202_062634_0ebe572d_9c27": {
+      "action_schema_version": "v1_move_collect_charge",
+      "checkpoint_path": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\models\\policies\\pol_20261202_062634_0ebe572d_9c27\\q_table_final.json",
+      "created_at": "2026-12-02T06:26:34.398807+00:00",
+      "criteria_failures": [],
+      "criteria_passed": true,
+      "env_fingerprint": "0ebe572dbc08117f9931b597fe0dc26cb32f3a1d322e4e6455258c7f10f774fd",
+      "evaluated_checkpoint_sha256": "0c0ead850795eaa55b177d6922d30fbadcda3fabefd8c8732b2abe31dc0ff2b6",
+      "evaluated_compatibility": {
+        "action_schema_version": "v1_move_collect_charge",
+        "reward_version": "v1_charge_reward",
+        "safety_supervision_version": "v4_conservative",
+        "state_schema_version": "v2_6cat_return_safety"
+      },
+      "evaluated_env_fingerprint": "0ebe572dbc08117f9931b597fe0dc26cb32f3a1d322e4e6455258c7f10f774fd",
+      "evaluation_history": [
+        {
+          "criteria_failures": [],
+          "criteria_passed": true,
+          "evaluated_checkpoint_sha256": "0c0ead850795eaa55b177d6922d30fbadcda3fabefd8c8732b2abe31dc0ff2b6",
+          "evaluated_env_fingerprint": "0ebe572dbc08117f9931b597fe0dc26cb32f3a1d322e4e6455258c7f10f774fd",
+          "evaluation_job_id": "eval_20261202_063015_9f831b",
+          "evaluation_metrics": {
+            "avg_charging_actions": 0.0,
+            "avg_distance_m": 612.0939,
+            "avg_final_battery": 48.7325,
+            "avg_reward": 45.19,
+            "avg_steps": 50.41,
+            "battery_depletion_rate": 0.0,
+            "completion_rate": 1.0,
+            "episodes": 100,
+            "failure_reason_breakdown": {},
+            "status_counts": {
+              "COMPLETED": 100
+            },
+            "std_charging_actions": 0.0,
+            "std_distance_m": 60.3853,
+            "std_final_battery": 4.7774,
+            "std_reward": 10.6176,
+            "std_steps": 4.4656
+          },
+          "evaluation_status": "completed",
+          "evaluation_timestamp": "2026-12-02T06:30:27.902737+00:00",
+          "result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261202_062634_0ebe572d_9c27\\eval_20261202_063015_9f831b"
+        }
+      ],
+      "evaluation_metrics": {
+        "avg_charging_actions": 0.0,
+        "avg_distance_m": 612.0939,
+        "avg_final_battery": 48.7325,
+        "avg_reward": 45.19,
+        "avg_steps": 50.41,
+        "battery_depletion_rate": 0.0,
+        "completion_rate": 1.0,
+        "episodes": 100,
+        "failure_reason_breakdown": {},
+        "status_counts": {
+          "COMPLETED": 100
+        },
+        "std_charging_actions": 0.0,
+        "std_distance_m": 60.3853,
+        "std_final_battery": 4.7774,
+        "std_reward": 10.6176,
+        "std_steps": 4.4656
+      },
+      "evaluation_status": "completed",
+      "evaluation_timestamp": "2026-12-02T06:30:27.902737+00:00",
+      "latest_result_dir": "C:\\Users\\kajej\\OneDrive\\Desktop\\Ai_exhibition\\EcoSweep\\backend\\results\\policy_evaluations\\pol_20261202_062634_0ebe572d_9c27\\eval_20261202_063015_9f831b",
+      "policy_id": "pol_20261202_062634_0ebe572d_9c27",
+      "rejected_at": null,
+      "rejection_reason": null,
+      "reward_version": "v1_charge_reward",
+      "safety_supervision_version": "v4_conservative",
+      "state_schema_version": "v2_6cat_return_safety",
+      "status": "APPROVED",
+      "training_config": {
+        "alpha": 0.1,
+        "checkpoint_interval": 100,
+        "decay_episodes": 6400,
+        "episodes": 8000,
+        "gamma": 0.98,
+        "initial_epsilon": 1.0,
+        "min_epsilon": 0.05,
+        "rolling_window": 100,
+        "seed": 42
+      },
+      "training_status": "completed",
+      "updated_at": "2026-12-02T06:31:29.498303+00:00"
+    }
+  },
+  "version": 1
+}

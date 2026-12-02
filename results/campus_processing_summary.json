@@ -1,0 +1,26 @@
+{
+  "source_features": 73,
+  "campus_buildings_retained": 29,
+  "excluded_building_features": [
+    "unnamed building",
+    "unnamed building"
+  ],
+  "source_path_features": 42,
+  "path_segments_after_clipping": 34,
+  "path_features_clipped": 4,
+  "path_features_removed": 8,
+  "output_features": 63,
+  "feature_counts": {
+    "service": 8,
+    "footway": 25,
+    "steps": 1,
+    "building": 29
+  },
+  "boundary_bounds_lon_lat": [
+    77.49593903026792,
+    28.751009330318997,
+    77.50022252720038,
+    28.754223275910473
+  ],
+  "warning": "Provisional geometry derived from building-footprint convex hull. Visually verify boundary and paths before using for robot navigation. OSM data may omit paths."
+}

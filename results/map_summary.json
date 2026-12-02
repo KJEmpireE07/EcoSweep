@@ -1,0 +1,49 @@
+{
+  "feature_count": 109,
+  "geometry_types": {
+    "Polygon": 30,
+    "LineString": 79
+  },
+  "highway_types": {
+    "trunk": 3,
+    "residential": 34,
+    "service": 15,
+    "footway": 26,
+    "steps": 1
+  },
+  "named_buildings": [
+    "A block",
+    "Admin",
+    "Aryabhatt Hall of Residence",
+    "Auditorium",
+    "B-Block",
+    "C block",
+    "C.V. Raman",
+    "Chandragupta",
+    "D Block",
+    "E-Block",
+    "F Block",
+    "G Block",
+    "H-Block",
+    "IC",
+    "KSM",
+    "KSOP",
+    "MPC",
+    "Saraswati",
+    "TBI",
+    "Vivekananda Hall of Residence",
+    "amul",
+    "big treat",
+    "guard room",
+    "staff quarters 2",
+    "staff quartes 1",
+    "tagore hall of residence"
+  ],
+  "bbox_lon_lat": [
+    77.4878411,
+    28.7468551,
+    77.5183048,
+    28.7786956
+  ],
+  "note": "Raw feature counts only; path connectivity and campus boundary still need validation."
+}

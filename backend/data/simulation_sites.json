@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "collection_points": [
+    {
+      "id": "bin_2",
+      "node_id": "n_157967.34_3185574.60",
+      "label": "C Block",
+      "active": true,
+      "status": "pending",
+      "capacity": 20.0,
+      "waste_quantity": 20.0
+    },
+    {
+      "id": "bin_3",
+      "node_id": "n_158051.19_3185594.14",
+      "label": "Amul / Central Walkway",
+      "active": true,
+      "status": "pending",
+      "capacity": 20.0,
+      "waste_quantity": 20.0
+    },
+    {
+      "id": "bin_4",
+      "node_id": "n_158144.15_3185551.64",
+      "label": "Auditorium",
+      "active": true,
+      "status": "pending",
+      "capacity": 20.0,
+      "waste_quantity": 20.0
+    },
+    {
+      "id": "bin_5",
+      "node_id": "n_158052.33_3185486.91",
+      "label": "F Block / KSOP",
+      "active": true,
+      "status": "pending",
+      "capacity": 20.0,
+      "waste_quantity": 20.0
+    },
+    {
+      "id": "bin_1",
+      "node_id": "n_157984.08_3185639.37",
+      "label": "Collection 1",
+      "active": true,
+      "status": "pending"
+    }
+  ],
+  "charging_station": {
+    "node_id": "n_158021.91_3185600.08",
+    "label": "Charging station"
+  },
+  "edge_conditions": {},
+  "robot_start_node": "n_158021.91_3185600.08",
+  "simulation_params": {
+    "battery_max": 100.0,
+    "initial_battery": 100.0,
+    "battery_cost_per_meter": 0.08,
+    "slippery_battery_multiplier": 1.25,
+    "failed_move_battery_cost": 0.5,
+    "low_battery_threshold": 30.0,
+    "charge_amount_per_step": 25.0,
+    "default_bin_capacity": 20.0,
+    "default_bin_waste": 20.0,
+    "max_steps": 250,
+    "normal_transition_probs": {
+      "success": 0.8,
+      "divert": 0.1,
+      "stay": 0.1
+    },
+    "slippery_transition_probs": {
+      "success": 0.55,
+      "divert": 0.3,
+      "stay": 0.15
+    }
+  },
+  "notes": [
+    "Initial demo positions are automatically suggested from the largest connected component.",
+    "Confirm every collection and charging location against the real campus before presenting them as real bins or infrastructure."
+  ]
+}

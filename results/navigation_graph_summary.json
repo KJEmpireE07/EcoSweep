@@ -1,0 +1,80 @@
+{
+  "source_path_geometries": 34,
+  "buildings_count": 29,
+  "surrounding_buildings_count": 2,
+  "source_graph": {
+    "source_file": "backend/data/navigation_graph_source.json",
+    "nodes": 125,
+    "edges": 127,
+    "connected_components": 3,
+    "component_sizes_nodes": [
+      117,
+      4,
+      4
+    ],
+    "total_edge_length_m": 1722.81
+  },
+  "active_graph": {
+    "graph_nodes": 117,
+    "graph_edges": 121,
+    "connected_components": 1,
+    "isolated_nodes": 0,
+    "preserved_junctions": 28,
+    "preserved_endpoints": 21,
+    "degree_distribution": {
+      "1": 21,
+      "2": 68,
+      "3": 27,
+      "4": 1
+    },
+    "total_edge_length_m": 1622.06
+  },
+  "target_spacing_m": {
+    "straight_m": 20.0,
+    "curves_m": 8.0
+  },
+  "source_runs_by_spacing": {
+    "20": 55,
+    "8": 15
+  },
+  "edge_length_stats_m": {
+    "overall": {
+      "count": 121,
+      "min": 2.13,
+      "median": 15.06,
+      "mean": 13.41,
+      "max": 25.88,
+      "distribution": {
+        "<5m": 10,
+        "5-12m": 42,
+        "12-23m": 65,
+        ">23m": 4
+      }
+    },
+    "straight": {
+      "count": 92,
+      "min": 2.13,
+      "median": 18.41,
+      "mean": 15.5,
+      "max": 25.88,
+      "distribution": {
+        "<5m": 9,
+        "5-12m": 14,
+        "12-23m": 65,
+        ">23m": 4
+      }
+    },
+    "curve": {
+      "count": 29,
+      "min": 3.82,
+      "median": 6.87,
+      "mean": 6.75,
+      "max": 9.41,
+      "distribution": {
+        "<5m": 1,
+        "5-12m": 28
+      }
+    }
+  },
+  "note": "Active graph contains only the largest connected component (1 component, 0 isolated nodes). Continuous chains between junctions are sampled evenly (~20 m straight, ~8 m curved)."
+}

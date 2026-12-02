@@ -1,0 +1,21 @@
+EcoSweep Phase 2.3 Evaluation Comparison Summary
+====================================================
+Episodes per policy : 100
+Paired seeds        : 10000..10099
+Checkpoint          : C:\Users\kajej\OneDrive\Desktop\Ai_exhibition\EcoSweep\backend\models\policies\pol_20261130_093105_371bf304_b038\q_table_final.json (episodes=8000)
+
+Metric                       Q-Learning     Baseline  Delta (Q-B)
+----------------------------------------------------------------
+Completion rate                  0.0300       0.9600      -0.9300
+Avg reward                     -146.980       -1.790     -145.190
+Std reward (pop)                 51.743       41.697             
+Avg steps                        128.91       101.86       +27.05
+Std steps (pop)                   45.47        24.48             
+Avg distance (m)                1462.95      1174.08      +288.87
+Std distance (m, pop)            569.65       364.21             
+Battery depletion rate           0.9100       0.0300      +0.8800
+Avg final battery (%)              4.63        32.10       -27.48
+Avg charging actions               1.13         1.33        -0.20
+
+Q-Learning failure reasons : {'battery_depleted': 91, 'max_steps_reached': 6}
+Baseline failure reasons   : {'battery_depleted': 3, 'insufficient_battery_for_safe_return': 1}

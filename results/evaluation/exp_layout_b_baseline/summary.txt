@@ -1,0 +1,14 @@
+EcoSweep Layout B Baseline Feasibility Evaluation (In-Memory Layout B)
+====================================================================
+Seeds: 10000..10099 (100 episodes)
+Safety margin: 1.25
+Completion rate: 100/100 (100.00%)
+All 5 bins collected: 100/100 (100.00%)
+Avg bins collected: 5.0 / 5 (std 0.0)
+Avg steps: 91.57 (std 13.798)
+Avg distance (m): 1018.2598 (std 171.537)
+Battery depletion rate: 0/100 (0.00%)
+Avg final battery (%): 34.5641 (std 3.6784)
+Avg charging actions: 0.81 (std 0.5949)
+Status counts: {'COMPLETED': 100}
+Failure reasons: {}

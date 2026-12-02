@@ -1,0 +1,4362 @@
+{
+  "type": "EcoSweepNavigationGraph",
+  "graph_role": "source",
+  "source": "backend/data/kiet_campus.geojson",
+  "crs_metric": "EPSG:32644",
+  "coordinate_order": "longitude,latitude",
+  "waypoint_spacing_m": {
+    "straight_m": 20.0,
+    "curves_m": 8.0,
+    "curve_angle_threshold_deg": 12.0
+  },
+  "snap_tolerance_m": 1.0,
+  "node_legend": {
+    "waypoint": "blue",
+    "collection": "orange",
+    "charging": "green"
+  },
+  "edge_legend": {
+    "normal": "grey/green",
+    "blocked": "red pathway segment",
+    "slippery": "yellow pathway segment"
+  },
+  "obstacle_policy": "Buildings/restricted polygons are non-traversable. Temporary blocked edges and slippery conditions are simulation properties; none are inferred as real obstacles from this OSM export.",
+  "warning": "Provisional geometry-derived graph. Building entrances, path accessibility and component connectivity require manual/on-campus validation.",
+  "nodes": [
+    {
+      "id": "n_157874.72_3185681.03",
+      "x_m": 157874.719,
+      "y_m": 3185681.031,
+      "lon": 77.4968895,
+      "lat": 28.7532278,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_157862.04_3185694.54",
+      "x_m": 157862.044,
+      "y_m": 3185694.541,
+      "lon": 77.4967558,
+      "lat": 28.7533462,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157849.37_3185708.05",
+      "x_m": 157849.368,
+      "y_m": 3185708.052,
+      "lon": 77.4966222,
+      "lat": 28.7534645,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157836.69_3185721.56",
+      "x_m": 157836.69,
+      "y_m": 3185721.56,
+      "lon": 77.4964885,
+      "lat": 28.7535828,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157824.01_3185735.07",
+      "x_m": 157824.011,
+      "y_m": 3185735.066,
+      "lon": 77.4963548,
+      "lat": 28.7537012,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157811.33_3185748.57",
+      "x_m": 157811.331,
+      "y_m": 3185748.573,
+      "lon": 77.4962211,
+      "lat": 28.7538195,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157798.65_3185762.08",
+      "x_m": 157798.652,
+      "y_m": 3185762.08,
+      "lon": 77.4960874,
+      "lat": 28.7539378,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157784.51_3185773.93",
+      "x_m": 157784.51,
+      "y_m": 3185773.932,
+      "lon": 77.4959393,
+      "lat": 28.7540408,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_157796.86_3185790.60",
+      "x_m": 157796.865,
+      "y_m": 3185790.599,
+      "lon": 77.4960606,
+      "lat": 28.7541943,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_157812.00_3185777.64",
+      "x_m": 157812.001,
+      "y_m": 3185777.642,
+      "lon": 77.4962192,
+      "lat": 28.7540816,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157825.28_3185762.72",
+      "x_m": 157825.282,
+      "y_m": 3185762.716,
+      "lon": 77.4963595,
+      "lat": 28.7539506,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157838.56_3185747.79",
+      "x_m": 157838.564,
+      "y_m": 3185747.79,
+      "lon": 77.4964998,
+      "lat": 28.7538197,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157851.85_3185732.86",
+      "x_m": 157851.845,
+      "y_m": 3185732.864,
+      "lon": 77.49664,
+      "lat": 28.7536887,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157865.15_3185717.96",
+      "x_m": 157865.149,
+      "y_m": 3185717.958,
+      "lon": 77.4967805,
+      "lat": 28.7535579,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157878.48_3185703.07",
+      "x_m": 157878.479,
+      "y_m": 3185703.075,
+      "lon": 77.4969213,
+      "lat": 28.7534274,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157883.37_3185699.12",
+      "x_m": 157883.365,
+      "y_m": 3185699.117,
+      "lon": 77.4969724,
+      "lat": 28.753393,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157888.80_3185696.09",
+      "x_m": 157888.798,
+      "y_m": 3185696.089,
+      "lon": 77.4970289,
+      "lat": 28.7533672,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_157880.90_3185686.83",
+      "x_m": 157880.896,
+      "y_m": 3185686.832,
+      "lon": 77.4969509,
+      "lat": 28.7532817,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_157980.74_3185560.92",
+      "x_m": 157980.745,
+      "y_m": 3185560.92,
+      "lon": 77.4980096,
+      "lat": 28.7521738,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_157967.34_3185574.60",
+      "x_m": 157967.34,
+      "y_m": 3185574.602,
+      "lon": 77.4978684,
+      "lat": 28.7522935,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157954.04_3185588.39",
+      "x_m": 157954.037,
+      "y_m": 3185588.386,
+      "lon": 77.4977283,
+      "lat": 28.7524142,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157940.77_3185602.20",
+      "x_m": 157940.77,
+      "y_m": 3185602.204,
+      "lon": 77.4975885,
+      "lat": 28.7525351,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157927.57_3185616.09",
+      "x_m": 157927.571,
+      "y_m": 3185616.086,
+      "lon": 77.4974494,
+      "lat": 28.7526567,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157914.37_3185629.97",
+      "x_m": 157914.372,
+      "y_m": 3185629.969,
+      "lon": 77.4973103,
+      "lat": 28.7527783,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157901.17_3185643.85",
+      "x_m": 157901.173,
+      "y_m": 3185643.852,
+      "lon": 77.4971711,
+      "lat": 28.7528999,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157887.97_3185657.73",
+      "x_m": 157887.974,
+      "y_m": 3185657.734,
+      "lon": 77.497032,
+      "lat": 28.7530214,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157874.77_3185671.62",
+      "x_m": 157874.775,
+      "y_m": 3185671.617,
+      "lon": 77.4968929,
+      "lat": 28.753143,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157885.31_3185691.06",
+      "x_m": 157885.315,
+      "y_m": 3185691.057,
+      "lon": 77.4969948,
+      "lat": 28.7533209,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157885.39_3185681.88",
+      "x_m": 157885.387,
+      "y_m": 3185681.882,
+      "lon": 77.4969983,
+      "lat": 28.7532383,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_157908.79_3185711.85",
+      "x_m": 157908.786,
+      "y_m": 3185711.85,
+      "lon": 77.4972285,
+      "lat": 28.7535145,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157914.04_3185712.03",
+      "x_m": 157914.044,
+      "y_m": 3185712.028,
+      "lon": 77.4972822,
+      "lat": 28.7535175,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157928.05_3185697.50",
+      "x_m": 157928.052,
+      "y_m": 3185697.496,
+      "lon": 77.4974298,
+      "lat": 28.7533903,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157942.06_3185682.96",
+      "x_m": 157942.06,
+      "y_m": 3185682.963,
+      "lon": 77.4975774,
+      "lat": 28.7532631,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157956.07_3185668.43",
+      "x_m": 157956.068,
+      "y_m": 3185668.43,
+      "lon": 77.497725,
+      "lat": 28.7531359,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157970.08_3185653.90",
+      "x_m": 157970.076,
+      "y_m": 3185653.898,
+      "lon": 77.4978725,
+      "lat": 28.7530086,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157984.08_3185639.37",
+      "x_m": 157984.084,
+      "y_m": 3185639.365,
+      "lon": 77.4980201,
+      "lat": 28.7528814,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_157998.09_3185624.83",
+      "x_m": 157998.092,
+      "y_m": 3185624.833,
+      "lon": 77.4981677,
+      "lat": 28.7527542,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158012.10_3185610.30",
+      "x_m": 158012.1,
+      "y_m": 3185610.3,
+      "lon": 77.4983153,
+      "lat": 28.752627,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_157949.19_3185745.99",
+      "x_m": 157949.19,
+      "y_m": 3185745.99,
+      "lon": 77.4976313,
+      "lat": 28.7538328,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 1
+    },
+    {
+      "id": "n_157936.87_3185757.10",
+      "x_m": 157936.871,
+      "y_m": 3185757.103,
+      "lon": 77.497502,
+      "lat": 28.7539297,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 1
+    },
+    {
+      "id": "n_157924.55_3185768.22",
+      "x_m": 157924.551,
+      "y_m": 3185768.216,
+      "lon": 77.4973727,
+      "lat": 28.7540265,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 1
+    },
+    {
+      "id": "n_157914.96_3185780.47",
+      "x_m": 157914.96,
+      "y_m": 3185780.467,
+      "lon": 77.497271,
+      "lat": 28.7541343,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 1
+    },
+    {
+      "id": "n_157994.47_3185573.97",
+      "x_m": 157994.468,
+      "y_m": 3185573.972,
+      "lon": 77.498146,
+      "lat": 28.752295,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158008.19_3185587.02",
+      "x_m": 158008.19,
+      "y_m": 3185587.025,
+      "lon": 77.4982823,
+      "lat": 28.7524163,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158021.91_3185600.08",
+      "x_m": 158021.913,
+      "y_m": 3185600.077,
+      "lon": 77.4984187,
+      "lat": 28.7525375,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_157995.56_3185545.72",
+      "x_m": 157995.556,
+      "y_m": 3185545.721,
+      "lon": 77.4981656,
+      "lat": 28.7520408,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_157999.57_3185548.83",
+      "x_m": 157999.57,
+      "y_m": 3185548.833,
+      "lon": 77.4982057,
+      "lat": 28.7520699,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158014.36_3185526.44",
+      "x_m": 158014.356,
+      "y_m": 3185526.443,
+      "lon": 77.4983636,
+      "lat": 28.7518721,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158004.96_3185536.08",
+      "x_m": 158004.956,
+      "y_m": 3185536.082,
+      "lon": 77.4982646,
+      "lat": 28.7519565,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158005.43_3185604.05",
+      "x_m": 158005.431,
+      "y_m": 3185604.047,
+      "lon": 77.498249,
+      "lat": 28.7525689,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158025.03_3185537.26",
+      "x_m": 158025.033,
+      "y_m": 3185537.262,
+      "lon": 77.4984695,
+      "lat": 28.7519724,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158035.71_3185548.08",
+      "x_m": 158035.71,
+      "y_m": 3185548.08,
+      "lon": 77.4985754,
+      "lat": 28.7520727,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158038.39_3185503.17",
+      "x_m": 158038.389,
+      "y_m": 3185503.17,
+      "lon": 77.4986163,
+      "lat": 28.7516688,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158026.11_3185514.25",
+      "x_m": 158026.115,
+      "y_m": 3185514.25,
+      "lon": 77.4984875,
+      "lat": 28.7517654,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158025.49_3185596.21",
+      "x_m": 158025.487,
+      "y_m": 3185596.209,
+      "lon": 77.4984564,
+      "lat": 28.7525036,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158040.97_3185609.72",
+      "x_m": 158040.968,
+      "y_m": 3185609.722,
+      "lon": 77.4986106,
+      "lat": 28.7526295,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158056.45_3185623.24",
+      "x_m": 158056.448,
+      "y_m": 3185623.235,
+      "lon": 77.4987648,
+      "lat": 28.7527553,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158034.45_3185586.43",
+      "x_m": 158034.452,
+      "y_m": 3185586.433,
+      "lon": 77.498551,
+      "lat": 28.7524179,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158028.80_3185580.56",
+      "x_m": 158028.802,
+      "y_m": 3185580.561,
+      "lon": 77.498495,
+      "lat": 28.7523635,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158037.57_3185583.02",
+      "x_m": 158037.57,
+      "y_m": 3185583.022,
+      "lon": 77.4985839,
+      "lat": 28.752388,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158047.45_3185559.97",
+      "x_m": 158047.451,
+      "y_m": 3185559.972,
+      "lon": 77.4986918,
+      "lat": 28.752183,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158059.19_3185571.86",
+      "x_m": 158059.191,
+      "y_m": 3185571.864,
+      "lon": 77.4988083,
+      "lat": 28.7522932,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158037.92_3185545.60",
+      "x_m": 158037.916,
+      "y_m": 3185545.596,
+      "lon": 77.4985987,
+      "lat": 28.7520509,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158051.19_3185594.14",
+      "x_m": 158051.19,
+      "y_m": 3185594.143,
+      "lon": 77.4987198,
+      "lat": 28.7524918,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158046.79_3185510.57",
+      "x_m": 158046.794,
+      "y_m": 3185510.571,
+      "lon": 77.4987,
+      "lat": 28.7517377,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158042.71_3185506.70",
+      "x_m": 158042.707,
+      "y_m": 3185506.705,
+      "lon": 77.4986594,
+      "lat": 28.7517018,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158052.33_3185486.91",
+      "x_m": 158052.329,
+      "y_m": 3185486.91,
+      "lon": 77.4987637,
+      "lat": 28.751526,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158066.27_3185470.65",
+      "x_m": 158066.268,
+      "y_m": 3185470.65,
+      "lon": 77.4989111,
+      "lat": 28.7513832,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158048.39_3185600.26",
+      "x_m": 158048.39,
+      "y_m": 3185600.26,
+      "lon": 77.4986893,
+      "lat": 28.7525462,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158043.58_3185606.62",
+      "x_m": 158043.576,
+      "y_m": 3185606.621,
+      "lon": 77.4986382,
+      "lat": 28.7526022,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158062.82_3185525.70",
+      "x_m": 158062.821,
+      "y_m": 3185525.705,
+      "lon": 77.4988593,
+      "lat": 28.7518783,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158049.39_3185507.83",
+      "x_m": 158049.394,
+      "y_m": 3185507.83,
+      "lon": 77.4987274,
+      "lat": 28.7517137,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158052.73_3185592.33",
+      "x_m": 158052.732,
+      "y_m": 3185592.333,
+      "lon": 77.4987361,
+      "lat": 28.7524759,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158090.33_3185729.05",
+      "x_m": 158090.335,
+      "y_m": 3185729.049,
+      "lon": 77.4990794,
+      "lat": 28.7537176,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 2
+    },
+    {
+      "id": "n_158077.54_3185740.74",
+      "x_m": 158077.537,
+      "y_m": 3185740.741,
+      "lon": 77.498945,
+      "lat": 28.7538195,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 2
+    },
+    {
+      "id": "n_158064.74_3185752.43",
+      "x_m": 158064.739,
+      "y_m": 3185752.434,
+      "lon": 77.4988107,
+      "lat": 28.7539215,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 2
+    },
+    {
+      "id": "n_158051.94_3185764.13",
+      "x_m": 158051.941,
+      "y_m": 3185764.126,
+      "lon": 77.4986763,
+      "lat": 28.7540234,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 2
+    },
+    {
+      "id": "n_158060.28_3185598.49",
+      "x_m": 158060.278,
+      "y_m": 3185598.493,
+      "lon": 77.4988114,
+      "lat": 28.7525334,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158057.66_3185586.55",
+      "x_m": 158057.657,
+      "y_m": 3185586.549,
+      "lon": 77.4987882,
+      "lat": 28.7524251,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158053.14_3185626.39",
+      "x_m": 158053.137,
+      "y_m": 3185626.385,
+      "lon": 77.49873,
+      "lat": 28.7527828,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158060.14_3185622.24",
+      "x_m": 158060.136,
+      "y_m": 3185622.239,
+      "lon": 77.4988028,
+      "lat": 28.7527473,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158067.47_3185568.95",
+      "x_m": 158067.469,
+      "y_m": 3185568.945,
+      "lon": 77.4988938,
+      "lat": 28.7522691,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158073.94_3185563.77",
+      "x_m": 158073.942,
+      "y_m": 3185563.772,
+      "lon": 77.4989615,
+      "lat": 28.7522242,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158079.72_3185557.77",
+      "x_m": 158079.719,
+      "y_m": 3185557.774,
+      "lon": 77.4990224,
+      "lat": 28.7521717,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158087.49_3185549.00",
+      "x_m": 158087.491,
+      "y_m": 3185548.998,
+      "lon": 77.4991045,
+      "lat": 28.7520947,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158075.16_3185537.35",
+      "x_m": 158075.156,
+      "y_m": 3185537.352,
+      "lon": 77.4989819,
+      "lat": 28.7519865,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158065.84_3185523.21",
+      "x_m": 158065.839,
+      "y_m": 3185523.207,
+      "lon": 77.4988909,
+      "lat": 28.7518566,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158086.66_3185559.40",
+      "x_m": 158086.663,
+      "y_m": 3185559.397,
+      "lon": 77.4990929,
+      "lat": 28.7521882,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158093.61_3185561.02",
+      "x_m": 158093.606,
+      "y_m": 3185561.021,
+      "lon": 77.4991634,
+      "lat": 28.7522046,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158099.19_3185565.41",
+      "x_m": 158099.194,
+      "y_m": 3185565.414,
+      "lon": 77.4992192,
+      "lat": 28.7522457,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158102.40_3185569.33",
+      "x_m": 158102.4,
+      "y_m": 3185569.327,
+      "lon": 77.4992508,
+      "lat": 28.7522818,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158089.04_3185550.46",
+      "x_m": 158089.041,
+      "y_m": 3185550.462,
+      "lon": 77.4991199,
+      "lat": 28.7521083,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158115.45_3185554.24",
+      "x_m": 158115.454,
+      "y_m": 3185554.236,
+      "lon": 77.4993888,
+      "lat": 28.7521493,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158108.53_3185554.99",
+      "x_m": 158108.527,
+      "y_m": 3185554.995,
+      "lon": 77.4993178,
+      "lat": 28.7521543,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158101.57_3185555.50",
+      "x_m": 158101.574,
+      "y_m": 3185555.496,
+      "lon": 77.4992465,
+      "lat": 28.752157,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158094.80_3185554.36",
+      "x_m": 158094.803,
+      "y_m": 3185554.357,
+      "lon": 77.4991776,
+      "lat": 28.7521449,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158110.54_3185529.36",
+      "x_m": 158110.536,
+      "y_m": 3185529.362,
+      "lon": 77.499346,
+      "lat": 28.7519239,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158099.79_3185539.91",
+      "x_m": 158099.788,
+      "y_m": 3185539.912,
+      "lon": 77.499233,
+      "lat": 28.7520161,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158092.24_3185577.71",
+      "x_m": 158092.239,
+      "y_m": 3185577.706,
+      "lon": 77.4991444,
+      "lat": 28.7523546,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158109.55_3185567.92",
+      "x_m": 158109.551,
+      "y_m": 3185567.922,
+      "lon": 77.4993243,
+      "lat": 28.752271,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158113.31_3185560.74",
+      "x_m": 158113.307,
+      "y_m": 3185560.737,
+      "lon": 77.4993649,
+      "lat": 28.7522073,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158093.61_3185513.75",
+      "x_m": 158093.614,
+      "y_m": 3185513.755,
+      "lon": 77.4991777,
+      "lat": 28.7517788,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158099.31_3185508.66",
+      "x_m": 158099.311,
+      "y_m": 3185508.661,
+      "lon": 77.4992375,
+      "lat": 28.7517344,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158105.51_3185509.23",
+      "x_m": 158105.509,
+      "y_m": 3185509.231,
+      "lon": 77.4993007,
+      "lat": 28.7517412,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158111.92_3185510.92",
+      "x_m": 158111.92,
+      "y_m": 3185510.918,
+      "lon": 77.4993657,
+      "lat": 28.7517581,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158118.04_3185516.24",
+      "x_m": 158118.043,
+      "y_m": 3185516.244,
+      "lon": 77.4994267,
+      "lat": 28.7518077,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158128.83_3185539.65",
+      "x_m": 158128.826,
+      "y_m": 3185539.646,
+      "lon": 77.4995299,
+      "lat": 28.7520214,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158118.98_3185523.43",
+      "x_m": 158118.978,
+      "y_m": 3185523.431,
+      "lon": 77.4994341,
+      "lat": 28.7518727,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158130.53_3185510.63",
+      "x_m": 158130.532,
+      "y_m": 3185510.631,
+      "lon": 77.4995561,
+      "lat": 28.7517604,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158122.10_3185498.70",
+      "x_m": 158122.104,
+      "y_m": 3185498.695,
+      "lon": 77.4994735,
+      "lat": 28.7516507,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158112.64_3185486.73",
+      "x_m": 158112.636,
+      "y_m": 3185486.734,
+      "lon": 77.4993803,
+      "lat": 28.7515404,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158113.76_3185593.03",
+      "x_m": 158113.759,
+      "y_m": 3185593.034,
+      "lon": 77.4993598,
+      "lat": 28.7524984,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158116.88_3185579.26",
+      "x_m": 158116.877,
+      "y_m": 3185579.257,
+      "lon": 77.4993958,
+      "lat": 28.7523751,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158120.72_3185565.65",
+      "x_m": 158120.72,
+      "y_m": 3185565.647,
+      "lon": 77.4994392,
+      "lat": 28.7522535,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158120.34_3185560.03",
+      "x_m": 158120.339,
+      "y_m": 3185560.03,
+      "lon": 77.499437,
+      "lat": 28.7522028,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158118.84_3185552.93",
+      "x_m": 158118.839,
+      "y_m": 3185552.926,
+      "lon": 77.4994238,
+      "lat": 28.7521384,
+      "kind": "waypoint",
+      "degree": 4,
+      "component": 0
+    },
+    {
+      "id": "n_158144.15_3185551.64",
+      "x_m": 158144.155,
+      "y_m": 3185551.638,
+      "lon": 77.499683,
+      "lat": 28.7521335,
+      "kind": "waypoint",
+      "degree": 3,
+      "component": 0
+    },
+    {
+      "id": "n_158137.08_3185550.72",
+      "x_m": 158137.075,
+      "y_m": 3185550.725,
+      "lon": 77.4996109,
+      "lat": 28.7521234,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158168.03_3185644.60",
+      "x_m": 158168.028,
+      "y_m": 3185644.604,
+      "lon": 77.4998991,
+      "lat": 28.7529774,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    },
+    {
+      "id": "n_158167.73_3185623.45",
+      "x_m": 158167.731,
+      "y_m": 3185623.45,
+      "lon": 77.4999024,
+      "lat": 28.7527867,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158167.43_3185602.30",
+      "x_m": 158167.435,
+      "y_m": 3185602.295,
+      "lon": 77.4999058,
+      "lat": 28.7525961,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158167.14_3185581.14",
+      "x_m": 158167.138,
+      "y_m": 3185581.141,
+      "lon": 77.4999091,
+      "lat": 28.7524054,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158165.54_3185575.29",
+      "x_m": 158165.537,
+      "y_m": 3185575.289,
+      "lon": 77.4998945,
+      "lat": 28.7523523,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158161.90_3185570.47",
+      "x_m": 158161.905,
+      "y_m": 3185570.473,
+      "lon": 77.4998588,
+      "lat": 28.7523079,
+      "kind": "waypoint",
+      "degree": 2,
+      "component": 0
+    },
+    {
+      "id": "n_158146.08_3185549.04",
+      "x_m": 158146.083,
+      "y_m": 3185549.039,
+      "lon": 77.4997035,
+      "lat": 28.7521106,
+      "kind": "waypoint",
+      "degree": 1,
+      "component": 0
+    }
+  ],
+  "edges": [
+    {
+      "from": "n_157874.72_3185681.03",
+      "to": "n_157862.04_3185694.54",
+      "length_m": 18.526,
+      "cost": 18.526,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157874.72_3185681.03",
+      "to": "n_157880.90_3185686.83",
+      "length_m": 8.473,
+      "cost": 8.473,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157874.72_3185681.03",
+      "to": "n_157874.77_3185671.62",
+      "length_m": 9.414,
+      "cost": 9.414,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_157862.04_3185694.54",
+      "to": "n_157849.37_3185708.05",
+      "length_m": 18.526,
+      "cost": 18.526,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157849.37_3185708.05",
+      "to": "n_157836.69_3185721.56",
+      "length_m": 18.526,
+      "cost": 18.526,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157836.69_3185721.56",
+      "to": "n_157824.01_3185735.07",
+      "length_m": 18.526,
+      "cost": 18.526,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157824.01_3185735.07",
+      "to": "n_157811.33_3185748.57",
+      "length_m": 18.526,
+      "cost": 18.526,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157811.33_3185748.57",
+      "to": "n_157798.65_3185762.08",
+      "length_m": 18.526,
+      "cost": 18.526,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157798.65_3185762.08",
+      "to": "n_157784.51_3185773.93",
+      "length_m": 18.452,
+      "cost": 18.452,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157796.86_3185790.60",
+      "to": "n_157812.00_3185777.64",
+      "length_m": 19.924,
+      "cost": 19.924,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157812.00_3185777.64",
+      "to": "n_157825.28_3185762.72",
+      "length_m": 19.98,
+      "cost": 19.98,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157825.28_3185762.72",
+      "to": "n_157838.56_3185747.79",
+      "length_m": 19.98,
+      "cost": 19.98,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157838.56_3185747.79",
+      "to": "n_157851.85_3185732.86",
+      "length_m": 19.98,
+      "cost": 19.98,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157851.85_3185732.86",
+      "to": "n_157865.15_3185717.96",
+      "length_m": 19.98,
+      "cost": 19.98,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157865.15_3185717.96",
+      "to": "n_157878.48_3185703.07",
+      "length_m": 19.98,
+      "cost": 19.98,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157878.48_3185703.07",
+      "to": "n_157883.37_3185699.12",
+      "length_m": 6.288,
+      "cost": 6.288,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_157883.37_3185699.12",
+      "to": "n_157888.80_3185696.09",
+      "length_m": 6.219,
+      "cost": 6.219,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_157888.80_3185696.09",
+      "to": "n_157885.31_3185691.06",
+      "length_m": 6.12,
+      "cost": 6.12,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_157888.80_3185696.09",
+      "to": "n_157908.79_3185711.85",
+      "length_m": 25.454,
+      "cost": 25.454,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157880.90_3185686.83",
+      "to": "n_157885.31_3185691.06",
+      "length_m": 6.114,
+      "cost": 6.114,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_157880.90_3185686.83",
+      "to": "n_157885.39_3185681.88",
+      "length_m": 6.683,
+      "cost": 6.683,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157980.74_3185560.92",
+      "to": "n_157967.34_3185574.60",
+      "length_m": 19.155,
+      "cost": 19.155,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157980.74_3185560.92",
+      "to": "n_157994.47_3185573.97",
+      "length_m": 18.939,
+      "cost": 18.939,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157980.74_3185560.92",
+      "to": "n_157995.56_3185545.72",
+      "length_m": 21.222,
+      "cost": 21.222,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157967.34_3185574.60",
+      "to": "n_157954.04_3185588.39",
+      "length_m": 19.156,
+      "cost": 19.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157954.04_3185588.39",
+      "to": "n_157940.77_3185602.20",
+      "length_m": 19.156,
+      "cost": 19.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157940.77_3185602.20",
+      "to": "n_157927.57_3185616.09",
+      "length_m": 19.156,
+      "cost": 19.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157927.57_3185616.09",
+      "to": "n_157914.37_3185629.97",
+      "length_m": 19.156,
+      "cost": 19.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157914.37_3185629.97",
+      "to": "n_157901.17_3185643.85",
+      "length_m": 19.156,
+      "cost": 19.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157901.17_3185643.85",
+      "to": "n_157887.97_3185657.73",
+      "length_m": 19.156,
+      "cost": 19.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157887.97_3185657.73",
+      "to": "n_157874.77_3185671.62",
+      "length_m": 19.156,
+      "cost": 19.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157908.79_3185711.85",
+      "to": "n_157914.04_3185712.03",
+      "length_m": 5.261,
+      "cost": 5.261,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_157914.04_3185712.03",
+      "to": "n_157928.05_3185697.50",
+      "length_m": 20.185,
+      "cost": 20.185,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157928.05_3185697.50",
+      "to": "n_157942.06_3185682.96",
+      "length_m": 20.185,
+      "cost": 20.185,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157942.06_3185682.96",
+      "to": "n_157956.07_3185668.43",
+      "length_m": 20.185,
+      "cost": 20.185,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157956.07_3185668.43",
+      "to": "n_157970.08_3185653.90",
+      "length_m": 20.185,
+      "cost": 20.185,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157970.08_3185653.90",
+      "to": "n_157984.08_3185639.37",
+      "length_m": 20.185,
+      "cost": 20.185,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157984.08_3185639.37",
+      "to": "n_157998.09_3185624.83",
+      "length_m": 20.185,
+      "cost": 20.185,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157998.09_3185624.83",
+      "to": "n_158012.10_3185610.30",
+      "length_m": 20.185,
+      "cost": 20.185,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158012.10_3185610.30",
+      "to": "n_158005.43_3185604.05",
+      "length_m": 9.142,
+      "cost": 9.142,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158012.10_3185610.30",
+      "to": "n_158021.91_3185600.08",
+      "length_m": 14.171,
+      "cost": 14.171,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157949.19_3185745.99",
+      "to": "n_157936.87_3185757.10",
+      "length_m": 16.591,
+      "cost": 16.591,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157936.87_3185757.10",
+      "to": "n_157924.55_3185768.22",
+      "length_m": 16.591,
+      "cost": 16.591,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157924.55_3185768.22",
+      "to": "n_157914.96_3185780.47",
+      "length_m": 15.559,
+      "cost": 15.559,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157994.47_3185573.97",
+      "to": "n_158008.19_3185587.02",
+      "length_m": 18.939,
+      "cost": 18.939,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158008.19_3185587.02",
+      "to": "n_158021.91_3185600.08",
+      "length_m": 18.939,
+      "cost": 18.939,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158021.91_3185600.08",
+      "to": "n_158025.49_3185596.21",
+      "length_m": 5.266,
+      "cost": 5.266,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157995.56_3185545.72",
+      "to": "n_157999.57_3185548.83",
+      "length_m": 5.079,
+      "cost": 5.079,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_157995.56_3185545.72",
+      "to": "n_158004.96_3185536.08",
+      "length_m": 13.464,
+      "cost": 13.464,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158014.36_3185526.44",
+      "to": "n_158004.96_3185536.08",
+      "length_m": 13.464,
+      "cost": 13.464,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158014.36_3185526.44",
+      "to": "n_158025.03_3185537.26",
+      "length_m": 15.2,
+      "cost": 15.2,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158014.36_3185526.44",
+      "to": "n_158026.11_3185514.25",
+      "length_m": 16.939,
+      "cost": 16.939,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158025.03_3185537.26",
+      "to": "n_158035.71_3185548.08",
+      "length_m": 15.2,
+      "cost": 15.2,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158035.71_3185548.08",
+      "to": "n_158047.45_3185559.97",
+      "length_m": 16.711,
+      "cost": 16.711,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158035.71_3185548.08",
+      "to": "n_158037.92_3185545.60",
+      "length_m": 3.323,
+      "cost": 3.323,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158038.39_3185503.17",
+      "to": "n_158026.11_3185514.25",
+      "length_m": 16.535,
+      "cost": 16.535,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158038.39_3185503.17",
+      "to": "n_158042.71_3185506.70",
+      "length_m": 5.579,
+      "cost": 5.579,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158038.39_3185503.17",
+      "to": "n_158052.33_3185486.91",
+      "length_m": 21.417,
+      "cost": 21.417,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158025.49_3185596.21",
+      "to": "n_158040.97_3185609.72",
+      "length_m": 20.549,
+      "cost": 20.549,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158025.49_3185596.21",
+      "to": "n_158034.45_3185586.43",
+      "length_m": 13.265,
+      "cost": 13.265,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158040.97_3185609.72",
+      "to": "n_158056.45_3185623.24",
+      "length_m": 20.549,
+      "cost": 20.549,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158056.45_3185623.24",
+      "to": "n_158053.14_3185626.39",
+      "length_m": 4.57,
+      "cost": 4.57,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158056.45_3185623.24",
+      "to": "n_158060.14_3185622.24",
+      "length_m": 3.82,
+      "cost": 3.82,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158034.45_3185586.43",
+      "to": "n_158028.80_3185580.56",
+      "length_m": 8.149,
+      "cost": 8.149,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158034.45_3185586.43",
+      "to": "n_158037.57_3185583.02",
+      "length_m": 4.621,
+      "cost": 4.621,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158037.57_3185583.02",
+      "to": "n_158051.19_3185594.14",
+      "length_m": 17.583,
+      "cost": 17.583,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158037.57_3185583.02",
+      "to": "n_158059.19_3185571.86",
+      "length_m": 24.331,
+      "cost": 24.331,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158047.45_3185559.97",
+      "to": "n_158059.19_3185571.86",
+      "length_m": 16.711,
+      "cost": 16.711,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158059.19_3185571.86",
+      "to": "n_158067.47_3185568.95",
+      "length_m": 8.777,
+      "cost": 8.777,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158051.19_3185594.14",
+      "to": "n_158048.39_3185600.26",
+      "length_m": 6.728,
+      "cost": 6.728,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158051.19_3185594.14",
+      "to": "n_158052.73_3185592.33",
+      "length_m": 2.377,
+      "cost": 2.377,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158046.79_3185510.57",
+      "to": "n_158042.71_3185506.70",
+      "length_m": 5.626,
+      "cost": 5.626,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158046.79_3185510.57",
+      "to": "n_158062.82_3185525.70",
+      "length_m": 22.044,
+      "cost": 22.044,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158046.79_3185510.57",
+      "to": "n_158049.39_3185507.83",
+      "length_m": 3.777,
+      "cost": 3.777,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158052.33_3185486.91",
+      "to": "n_158066.27_3185470.65",
+      "length_m": 21.417,
+      "cost": 21.417,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158048.39_3185600.26",
+      "to": "n_158043.58_3185606.62",
+      "length_m": 7.977,
+      "cost": 7.977,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158062.82_3185525.70",
+      "to": "n_158075.16_3185537.35",
+      "length_m": 16.964,
+      "cost": 16.964,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158062.82_3185525.70",
+      "to": "n_158065.84_3185523.21",
+      "length_m": 3.917,
+      "cost": 3.917,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158052.73_3185592.33",
+      "to": "n_158060.28_3185598.49",
+      "length_m": 9.742,
+      "cost": 9.742,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158052.73_3185592.33",
+      "to": "n_158057.66_3185586.55",
+      "length_m": 7.597,
+      "cost": 7.597,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158090.33_3185729.05",
+      "to": "n_158077.54_3185740.74",
+      "length_m": 17.335,
+      "cost": 17.335,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158077.54_3185740.74",
+      "to": "n_158064.74_3185752.43",
+      "length_m": 17.335,
+      "cost": 17.335,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158064.74_3185752.43",
+      "to": "n_158051.94_3185764.13",
+      "length_m": 17.335,
+      "cost": 17.335,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158067.47_3185568.95",
+      "to": "n_158073.94_3185563.77",
+      "length_m": 8.286,
+      "cost": 8.286,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158073.94_3185563.77",
+      "to": "n_158079.72_3185557.77",
+      "length_m": 8.328,
+      "cost": 8.328,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158079.72_3185557.77",
+      "to": "n_158086.66_3185559.40",
+      "length_m": 7.131,
+      "cost": 7.131,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158079.72_3185557.77",
+      "to": "n_158087.49_3185549.00",
+      "length_m": 11.722,
+      "cost": 11.722,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158087.49_3185549.00",
+      "to": "n_158075.16_3185537.35",
+      "length_m": 16.964,
+      "cost": 16.964,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158087.49_3185549.00",
+      "to": "n_158089.04_3185550.46",
+      "length_m": 2.132,
+      "cost": 2.132,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158086.66_3185559.40",
+      "to": "n_158093.61_3185561.02",
+      "length_m": 7.131,
+      "cost": 7.131,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158093.61_3185561.02",
+      "to": "n_158099.19_3185565.41",
+      "length_m": 7.108,
+      "cost": 7.108,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158099.19_3185565.41",
+      "to": "n_158102.40_3185569.33",
+      "length_m": 5.058,
+      "cost": 5.058,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158102.40_3185569.33",
+      "to": "n_158092.24_3185577.71",
+      "length_m": 13.17,
+      "cost": 13.17,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158102.40_3185569.33",
+      "to": "n_158109.55_3185567.92",
+      "length_m": 7.288,
+      "cost": 7.288,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158089.04_3185550.46",
+      "to": "n_158094.80_3185554.36",
+      "length_m": 6.955,
+      "cost": 6.955,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158089.04_3185550.46",
+      "to": "n_158099.79_3185539.91",
+      "length_m": 15.06,
+      "cost": 15.06,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158115.45_3185554.24",
+      "to": "n_158108.53_3185554.99",
+      "length_m": 6.968,
+      "cost": 6.968,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158115.45_3185554.24",
+      "to": "n_158113.31_3185560.74",
+      "length_m": 6.846,
+      "cost": 6.846,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158115.45_3185554.24",
+      "to": "n_158118.84_3185552.93",
+      "length_m": 3.629,
+      "cost": 3.629,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158108.53_3185554.99",
+      "to": "n_158101.57_3185555.50",
+      "length_m": 6.971,
+      "cost": 6.971,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158101.57_3185555.50",
+      "to": "n_158094.80_3185554.36",
+      "length_m": 6.866,
+      "cost": 6.866,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158110.54_3185529.36",
+      "to": "n_158099.79_3185539.91",
+      "length_m": 15.06,
+      "cost": 15.06,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158110.54_3185529.36",
+      "to": "n_158093.61_3185513.75",
+      "length_m": 23.02,
+      "cost": 23.02,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158110.54_3185529.36",
+      "to": "n_158128.83_3185539.65",
+      "length_m": 20.984,
+      "cost": 20.984,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158109.55_3185567.92",
+      "to": "n_158113.31_3185560.74",
+      "length_m": 8.108,
+      "cost": 8.108,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158093.61_3185513.75",
+      "to": "n_158099.31_3185508.66",
+      "length_m": 7.642,
+      "cost": 7.642,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158099.31_3185508.66",
+      "to": "n_158105.51_3185509.23",
+      "length_m": 6.225,
+      "cost": 6.225,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158105.51_3185509.23",
+      "to": "n_158111.92_3185510.92",
+      "length_m": 6.629,
+      "cost": 6.629,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158111.92_3185510.92",
+      "to": "n_158118.04_3185516.24",
+      "length_m": 8.115,
+      "cost": 8.115,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158128.83_3185539.65",
+      "to": "n_158118.98_3185523.43",
+      "length_m": 18.971,
+      "cost": 18.971,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158128.83_3185539.65",
+      "to": "n_158118.84_3185552.93",
+      "length_m": 16.617,
+      "cost": 16.617,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158118.98_3185523.43",
+      "to": "n_158130.53_3185510.63",
+      "length_m": 17.243,
+      "cost": 17.243,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158130.53_3185510.63",
+      "to": "n_158122.10_3185498.70",
+      "length_m": 14.612,
+      "cost": 14.612,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158122.10_3185498.70",
+      "to": "n_158112.64_3185486.73",
+      "length_m": 15.255,
+      "cost": 15.255,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158113.76_3185593.03",
+      "to": "n_158116.88_3185579.26",
+      "length_m": 14.125,
+      "cost": 14.125,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158116.88_3185579.26",
+      "to": "n_158120.72_3185565.65",
+      "length_m": 14.143,
+      "cost": 14.143,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158120.72_3185565.65",
+      "to": "n_158120.34_3185560.03",
+      "length_m": 5.629,
+      "cost": 5.629,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158120.34_3185560.03",
+      "to": "n_158118.84_3185552.93",
+      "length_m": 7.261,
+      "cost": 7.261,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158118.84_3185552.93",
+      "to": "n_158137.08_3185550.72",
+      "length_m": 18.369,
+      "cost": 18.369,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158144.15_3185551.64",
+      "to": "n_158137.08_3185550.72",
+      "length_m": 7.138,
+      "cost": 7.138,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158144.15_3185551.64",
+      "to": "n_158161.90_3185570.47",
+      "length_m": 25.881,
+      "cost": 25.881,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158144.15_3185551.64",
+      "to": "n_158146.08_3185549.04",
+      "length_m": 3.236,
+      "cost": 3.236,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158168.03_3185644.60",
+      "to": "n_158167.73_3185623.45",
+      "length_m": 21.156,
+      "cost": 21.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158167.73_3185623.45",
+      "to": "n_158167.43_3185602.30",
+      "length_m": 21.156,
+      "cost": 21.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158167.43_3185602.30",
+      "to": "n_158167.14_3185581.14",
+      "length_m": 21.156,
+      "cost": 21.156,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "straight"
+    },
+    {
+      "from": "n_158167.14_3185581.14",
+      "to": "n_158165.54_3185575.29",
+      "length_m": 6.067,
+      "cost": 6.067,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    },
+    {
+      "from": "n_158165.54_3185575.29",
+      "to": "n_158161.90_3185570.47",
+      "length_m": 6.032,
+      "cost": 6.032,
+      "surface": "normal",
+      "blocked": false,
+      "obstacle_type": null,
+      "segment_type": "curve"
+    }
+  ],
+  "landmarks": [
+    {
+      "name": "Auditorium",
+      "lon": 77.4998817,
+      "lat": 28.7520879,
+      "x_m": 158163.42,
+      "y_m": 3185546.0
+    },
+    {
+      "name": "Saraswati",
+      "lon": 77.4999509,
+      "lat": 28.7533244,
+      "x_m": 158174.22,
+      "y_m": 3185682.93
+    },
+    {
+      "name": "staff quartes 1",
+      "lon": 77.4990532,
+      "lat": 28.7530268,
+      "x_m": 158085.52,
+      "y_m": 3185652.52
+    },
+    {
+      "name": "staff quarters 2",
+      "lon": 77.4992698,
+      "lat": 28.7528466,
+      "x_m": 158106.1,
+      "y_m": 3185631.91
+    },
+    {
+      "name": "KSM",
+      "lon": 77.4989177,
+      "lat": 28.752654,
+      "x_m": 158071.06,
+      "y_m": 3185611.56
+    },
+    {
+      "name": "TBI",
+      "lon": 77.4990568,
+      "lat": 28.7523822,
+      "x_m": 158083.77,
+      "y_m": 3185581.02
+    },
+    {
+      "name": "Building",
+      "lon": 77.4993453,
+      "lat": 28.7525501,
+      "x_m": 158112.51,
+      "y_m": 3185598.8
+    },
+    {
+      "name": "Chandragupta",
+      "lon": 77.499188,
+      "lat": 28.7536299,
+      "x_m": 158100.66,
+      "y_m": 3185719.01
+    },
+    {
+      "name": "guard room",
+      "lon": 77.4961315,
+      "lat": 28.7540398,
+      "x_m": 157803.3,
+      "y_m": 3185773.26
+    },
+    {
+      "name": "G Block",
+      "lon": 77.4985713,
+      "lat": 28.7529167,
+      "x_m": 158038.06,
+      "y_m": 3185641.69
+    },
+    {
+      "name": "C.V. Raman",
+      "lon": 77.4989237,
+      "lat": 28.7532988,
+      "x_m": 158073.75,
+      "y_m": 3185683.05
+    },
+    {
+      "name": "B-Block",
+      "lon": 77.498099,
+      "lat": 28.7524219,
+      "x_m": 157990.29,
+      "y_m": 3185588.18
+    },
+    {
+      "name": "E-Block",
+      "lon": 77.4983713,
+      "lat": 28.7522182,
+      "x_m": 158016.24,
+      "y_m": 3185564.8
+    },
+    {
+      "name": "tagore hall of residence",
+      "lon": 77.4986428,
+      "lat": 28.7519628,
+      "x_m": 158041.94,
+      "y_m": 3185535.7
+    },
+    {
+      "name": "Aryabhatt Hall of Residence",
+      "lon": 77.4995333,
+      "lat": 28.7515857,
+      "x_m": 158127.73,
+      "y_m": 3185491.32
+    },
+    {
+      "name": "F Block",
+      "lon": 77.4988883,
+      "lat": 28.7516066,
+      "x_m": 158064.77,
+      "y_m": 3185495.49
+    },
+    {
+      "name": "KSOP",
+      "lon": 77.4991083,
+      "lat": 28.7513297,
+      "x_m": 158085.37,
+      "y_m": 3185464.14
+    },
+    {
+      "name": "Vivekananda Hall of Residence",
+      "lon": 77.4992951,
+      "lat": 28.751598,
+      "x_m": 158104.5,
+      "y_m": 3185493.36
+    },
+    {
+      "name": "MPC",
+      "lon": 77.4989512,
+      "lat": 28.7518231,
+      "x_m": 158071.63,
+      "y_m": 3185519.32
+    },
+    {
+      "name": "Building",
+      "lon": 77.4992027,
+      "lat": 28.7518793,
+      "x_m": 158096.39,
+      "y_m": 3185524.83
+    },
+    {
+      "name": "C block",
+      "lon": 77.4978116,
+      "lat": 28.7522261,
+      "x_m": 157961.56,
+      "y_m": 3185567.29
+    },
+    {
+      "name": "Building",
+      "lon": 77.4979222,
+      "lat": 28.7522498,
+      "x_m": 157972.45,
+      "y_m": 3185569.59
+    },
+    {
+      "name": "D Block",
+      "lon": 77.4977528,
+      "lat": 28.7525771,
+      "x_m": 157956.97,
+      "y_m": 3185606.39
+    },
+    {
+      "name": "A block",
+      "lon": 77.4971678,
+      "lat": 28.7531255,
+      "x_m": 157901.59,
+      "y_m": 3185668.89
+    },
+    {
+      "name": "big treat",
+      "lon": 77.498718,
+      "lat": 28.751616,
+      "x_m": 158048.16,
+      "y_m": 3185497.02
+    },
+    {
+      "name": "amul",
+      "lon": 77.4987595,
+      "lat": 28.7525379,
+      "x_m": 158055.22,
+      "y_m": 3185599.14
+    },
+    {
+      "name": "H-Block",
+      "lon": 77.4979105,
+      "lat": 28.7528056,
+      "x_m": 157973.12,
+      "y_m": 3185631.27
+    },
+    {
+      "name": "IC",
+      "lon": 77.4975535,
+      "lat": 28.7529097,
+      "x_m": 157938.57,
+      "y_m": 3185643.84
+    },
+    {
+      "name": "Admin",
+      "lon": 77.4973523,
+      "lat": 28.7532647,
+      "x_m": 157920.07,
+      "y_m": 3185683.79
+    }
+  ],
+  "buildings": [
+    {
+      "name": "Auditorium",
+      "label": "Auditorium",
+      "x_m": 158163.42,
+      "y_m": 3185546.0,
+      "area_m2": 886.6,
+      "polygons": [
+        [
+          [
+            [
+              158141.75,
+              3185544.7
+            ],
+            [
+              158164.24,
+              3185526.05
+            ],
+            [
+              158185.07,
+              3185547.3
+            ],
+            [
+              158164.02,
+              3185566.97
+            ],
+            [
+              158146.08,
+              3185549.04
+            ],
+            [
+              158141.75,
+              3185544.7
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Saraswati",
+      "label": "Saraswati",
+      "x_m": 158174.22,
+      "y_m": 3185682.93,
+      "area_m2": 799.1,
+      "polygons": [
+        [
+          [
+            [
+              158163.97,
+              3185701.64
+            ],
+            [
+              158163.28,
+              3185664.1
+            ],
+            [
+              158184.77,
+              3185664.22
+            ],
+            [
+              158184.87,
+              3185702.1
+            ],
+            [
+              158163.97,
+              3185701.64
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "staff quartes 1",
+      "label": "staff quartes 1",
+      "x_m": 158085.52,
+      "y_m": 3185652.52,
+      "area_m2": 228.2,
+      "polygons": [
+        [
+          [
+            [
+              158074.81,
+              3185657.81
+            ],
+            [
+              158074.86,
+              3185647.13
+            ],
+            [
+              158096.22,
+              3185647.22
+            ],
+            [
+              158096.18,
+              3185657.9
+            ],
+            [
+              158074.81,
+              3185657.81
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "staff quarters 2",
+      "label": "staff quarters 2",
+      "x_m": 158106.1,
+      "y_m": 3185631.91,
+      "area_m2": 216.9,
+      "polygons": [
+        [
+          [
+            [
+              158101.06,
+              3185644.35
+            ],
+            [
+              158101.16,
+              3185621.75
+            ],
+            [
+              158105.39,
+              3185621.61
+            ],
+            [
+              158110.24,
+              3185623.66
+            ],
+            [
+              158111.92,
+              3185640.16
+            ],
+            [
+              158109.44,
+              3185643.32
+            ],
+            [
+              158105.09,
+              3185644.94
+            ],
+            [
+              158101.06,
+              3185644.35
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "KSM",
+      "label": "KSM",
+      "x_m": 158071.06,
+      "y_m": 3185611.56,
+      "area_m2": 596.3,
+      "polygons": [
+        [
+          [
+            [
+              158052.85,
+              3185607.75
+            ],
+            [
+              158060.28,
+              3185598.49
+            ],
+            [
+              158063.28,
+              3185594.75
+            ],
+            [
+              158089.3,
+              3185615.41
+            ],
+            [
+              158078.13,
+              3185629.32
+            ],
+            [
+              158073.0,
+              3185625.25
+            ],
+            [
+              158069.97,
+              3185622.09
+            ],
+            [
+              158067.71,
+              3185621.36
+            ],
+            [
+              158065.71,
+              3185622.2
+            ],
+            [
+              158064.23,
+              3185622.46
+            ],
+            [
+              158062.75,
+              3185621.58
+            ],
+            [
+              158061.86,
+              3185620.7
+            ],
+            [
+              158061.38,
+              3185619.21
+            ],
+            [
+              158061.43,
+              3185617.27
+            ],
+            [
+              158062.47,
+              3185615.38
+            ],
+            [
+              158052.85,
+              3185607.75
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "TBI",
+      "label": "TBI",
+      "x_m": 158083.77,
+      "y_m": 3185581.02,
+      "area_m2": 536.6,
+      "polygons": [
+        [
+          [
+            [
+              158089.15,
+              3185599.09
+            ],
+            [
+              158085.93,
+              3185597.78
+            ],
+            [
+              158083.19,
+              3185599.12
+            ],
+            [
+              158073.63,
+              3185591.56
+            ],
+            [
+              158072.68,
+              3185587.95
+            ],
+            [
+              158068.61,
+              3185584.33
+            ],
+            [
+              158082.39,
+              3185568.96
+            ],
+            [
+              158092.24,
+              3185577.71
+            ],
+            [
+              158101.19,
+              3185585.66
+            ],
+            [
+              158089.15,
+              3185599.09
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": null,
+      "label": "Building",
+      "x_m": 158112.51,
+      "y_m": 3185598.8,
+      "area_m2": 156.9,
+      "polygons": [
+        [
+          [
+            [
+              158105.12,
+              3185603.77
+            ],
+            [
+              158106.67,
+              3185592.11
+            ],
+            [
+              158113.76,
+              3185593.03
+            ],
+            [
+              158119.9,
+              3185593.84
+            ],
+            [
+              158118.36,
+              3185605.5
+            ],
+            [
+              158105.12,
+              3185603.77
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Chandragupta",
+      "label": "Chandragupta",
+      "x_m": 158100.66,
+      "y_m": 3185719.01,
+      "area_m2": 699.4,
+      "polygons": [
+        [
+          [
+            [
+              158084.43,
+              3185722.35
+            ],
+            [
+              158075.3,
+              3185712.4
+            ],
+            [
+              158074.74,
+              3185711.79
+            ],
+            [
+              158088.96,
+              3185698.89
+            ],
+            [
+              158117.88,
+              3185732.13
+            ],
+            [
+              158103.89,
+              3185744.53
+            ],
+            [
+              158092.9,
+              3185733.29
+            ],
+            [
+              158100.61,
+              3185725.27
+            ],
+            [
+              158091.79,
+              3185715.66
+            ],
+            [
+              158084.43,
+              3185722.35
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "guard room",
+      "label": "guard room",
+      "x_m": 157803.3,
+      "y_m": 3185773.26,
+      "area_m2": 99.1,
+      "polygons": [
+        [
+          [
+            [
+              157796.19,
+              3185772.88
+            ],
+            [
+              157802.39,
+              3185766.24
+            ],
+            [
+              157810.41,
+              3185773.63
+            ],
+            [
+              157805.98,
+              3185778.39
+            ],
+            [
+              157804.21,
+              3185780.28
+            ],
+            [
+              157796.19,
+              3185772.88
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "G Block",
+      "label": "G Block",
+      "x_m": 158038.06,
+      "y_m": 3185641.69,
+      "area_m2": 1275.4,
+      "polygons": [
+        [
+          [
+            [
+              158011.6,
+              3185638.43
+            ],
+            [
+              158029.54,
+              3185616.55
+            ],
+            [
+              158064.53,
+              3185644.95
+            ],
+            [
+              158046.58,
+              3185666.84
+            ],
+            [
+              158011.6,
+              3185638.43
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "C.V. Raman",
+      "label": "C.V. Raman",
+      "x_m": 158073.75,
+      "y_m": 3185683.05,
+      "area_m2": 479.3,
+      "polygons": [
+        [
+          [
+            [
+              158068.68,
+              3185689.77
+            ],
+            [
+              158056.98,
+              3185676.84
+            ],
+            [
+              158056.77,
+              3185670.13
+            ],
+            [
+              158084.47,
+              3185669.26
+            ],
+            [
+              158085.09,
+              3185689.26
+            ],
+            [
+              158068.68,
+              3185689.77
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "B-Block",
+      "label": "B-Block",
+      "x_m": 157990.29,
+      "y_m": 3185588.18,
+      "area_m2": 997.4,
+      "polygons": [
+        [
+          [
+            [
+              157966.63,
+              3185580.76
+            ],
+            [
+              157973.42,
+              3185573.49
+            ],
+            [
+              157976.41,
+              3185570.3
+            ],
+            [
+              157982.29,
+              3185564.16
+            ],
+            [
+              158013.77,
+              3185595.6
+            ],
+            [
+              158005.43,
+              3185604.05
+            ],
+            [
+              157998.14,
+              3185611.43
+            ],
+            [
+              157966.63,
+              3185580.76
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "E-Block",
+      "label": "E-Block",
+      "x_m": 158016.24,
+      "y_m": 3185564.8,
+      "area_m2": 1656.0,
+      "polygons": [
+        [
+          [
+            [
+              157987.65,
+              3185565.31
+            ],
+            [
+              157997.32,
+              3185555.49
+            ],
+            [
+              157997.97,
+              3185551.33
+            ],
+            [
+              157999.57,
+              3185548.83
+            ],
+            [
+              158000.68,
+              3185547.11
+            ],
+            [
+              158008.16,
+              3185544.7
+            ],
+            [
+              158016.29,
+              3185536.44
+            ],
+            [
+              158044.83,
+              3185564.29
+            ],
+            [
+              158028.8,
+              3185580.56
+            ],
+            [
+              158016.29,
+              3185593.25
+            ],
+            [
+              157987.65,
+              3185565.31
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "tagore hall of residence",
+      "label": "tagore hall of residence",
+      "x_m": 158041.94,
+      "y_m": 3185535.7,
+      "area_m2": 1194.7,
+      "polygons": [
+        [
+          [
+            [
+              158017.56,
+              3185525.81
+            ],
+            [
+              158031.43,
+              3185511.68
+            ],
+            [
+              158074.69,
+              3185553.73
+            ],
+            [
+              158060.81,
+              3185567.86
+            ],
+            [
+              158037.92,
+              3185545.6
+            ],
+            [
+              158017.56,
+              3185525.81
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Aryabhatt Hall of Residence",
+      "label": "Aryabhatt Hall of Residence",
+      "x_m": 158127.73,
+      "y_m": 3185491.32,
+      "area_m2": 596.3,
+      "polygons": [
+        [
+          [
+            [
+              158104.28,
+              3185478.26
+            ],
+            [
+              158115.08,
+              3185467.73
+            ],
+            [
+              158142.83,
+              3185495.9
+            ],
+            [
+              158132.04,
+              3185506.43
+            ],
+            [
+              158112.64,
+              3185486.73
+            ],
+            [
+              158104.28,
+              3185478.26
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "F Block",
+      "label": "F Block",
+      "x_m": 158064.77,
+      "y_m": 3185495.49,
+      "area_m2": 595.3,
+      "polygons": [
+        [
+          [
+            [
+              158046.04,
+              3185504.52
+            ],
+            [
+              158072.23,
+              3185476.29
+            ],
+            [
+              158083.01,
+              3185486.46
+            ],
+            [
+              158057.4,
+              3185515.74
+            ],
+            [
+              158049.39,
+              3185507.83
+            ],
+            [
+              158046.04,
+              3185504.52
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "KSOP",
+      "label": "KSOP",
+      "x_m": 158085.37,
+      "y_m": 3185464.14,
+      "area_m2": 978.1,
+      "polygons": [
+        [
+          [
+            [
+              158072.23,
+              3185476.29
+            ],
+            [
+              158066.27,
+              3185470.65
+            ],
+            [
+              158063.09,
+              3185467.65
+            ],
+            [
+              158087.72,
+              3185441.83
+            ],
+            [
+              158107.65,
+              3185460.64
+            ],
+            [
+              158083.01,
+              3185486.46
+            ],
+            [
+              158072.23,
+              3185476.29
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Vivekananda Hall of Residence",
+      "label": "Vivekananda Hall of Residence",
+      "x_m": 158104.5,
+      "y_m": 3185493.36,
+      "area_m2": 777.8,
+      "polygons": [
+        [
+          [
+            [
+              158078.5,
+              3185509.55
+            ],
+            [
+              158104.08,
+              3185483.05
+            ],
+            [
+              158130.46,
+              3185508.24
+            ],
+            [
+              158122.0,
+              3185517.04
+            ],
+            [
+              158108.72,
+              3185504.69
+            ],
+            [
+              158107.71,
+              3185506.52
+            ],
+            [
+              158106.17,
+              3185507.6
+            ],
+            [
+              158104.35,
+              3185508.69
+            ],
+            [
+              158102.69,
+              3185507.35
+            ],
+            [
+              158101.12,
+              3185505.74
+            ],
+            [
+              158101.04,
+              3185503.68
+            ],
+            [
+              158086.7,
+              3185517.39
+            ],
+            [
+              158078.5,
+              3185509.55
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "MPC",
+      "label": "MPC",
+      "x_m": 158071.63,
+      "y_m": 3185519.32,
+      "area_m2": 267.0,
+      "polygons": [
+        [
+          [
+            [
+              158059.66,
+              3185517.51
+            ],
+            [
+              158069.37,
+              3185508.04
+            ],
+            [
+              158083.6,
+              3185521.14
+            ],
+            [
+              158074.41,
+              3185531.1
+            ],
+            [
+              158065.84,
+              3185523.21
+            ],
+            [
+              158059.66,
+              3185517.51
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": null,
+      "label": "Building",
+      "x_m": 158096.39,
+      "y_m": 3185524.83,
+      "area_m2": 115.3,
+      "polygons": [
+        [
+          [
+            [
+              158088.72,
+              3185523.34
+            ],
+            [
+              158095.36,
+              3185517.53
+            ],
+            [
+              158097.96,
+              3185520.01
+            ],
+            [
+              158104.21,
+              3185526.31
+            ],
+            [
+              158096.97,
+              3185532.66
+            ],
+            [
+              158088.72,
+              3185523.34
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "C block",
+      "label": "C block",
+      "x_m": 157961.56,
+      "y_m": 3185567.29,
+      "area_m2": 1609.6,
+      "polygons": [
+        [
+          [
+            [
+              157909.94,
+              3185612.57
+            ],
+            [
+              158001.84,
+              3185516.28
+            ],
+            [
+              158010.73,
+              3185524.67
+            ],
+            [
+              157971.47,
+              3185565.7
+            ],
+            [
+              157968.48,
+              3185568.88
+            ],
+            [
+              157945.84,
+              3185591.96
+            ],
+            [
+              157944.54,
+              3185593.6
+            ],
+            [
+              157918.81,
+              3185620.96
+            ],
+            [
+              157909.94,
+              3185612.57
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": null,
+      "label": "Building",
+      "x_m": 157972.45,
+      "y_m": 3185569.59,
+      "area_m2": 29.6,
+      "polygons": [
+        [
+          [
+            [
+              157968.48,
+              3185568.88
+            ],
+            [
+              157971.47,
+              3185565.7
+            ],
+            [
+              157973.93,
+              3185567.95
+            ],
+            [
+              157976.41,
+              3185570.3
+            ],
+            [
+              157973.42,
+              3185573.49
+            ],
+            [
+              157970.78,
+              3185571.04
+            ],
+            [
+              157968.48,
+              3185568.88
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "D Block",
+      "label": "D Block",
+      "x_m": 157956.97,
+      "y_m": 3185606.39,
+      "area_m2": 613.2,
+      "polygons": [
+        [
+          [
+            [
+              157944.54,
+              3185593.6
+            ],
+            [
+              157945.84,
+              3185591.96
+            ],
+            [
+              157948.54,
+              3185594.08
+            ],
+            [
+              157952.55,
+              3185597.21
+            ],
+            [
+              157956.65,
+              3185597.39
+            ],
+            [
+              157956.96,
+              3185590.15
+            ],
+            [
+              157971.81,
+              3185594.44
+            ],
+            [
+              157965.15,
+              3185604.36
+            ],
+            [
+              157975.91,
+              3185608.78
+            ],
+            [
+              157972.67,
+              3185615.16
+            ],
+            [
+              157966.34,
+              3185619.96
+            ],
+            [
+              157960.19,
+              3185618.82
+            ],
+            [
+              157959.09,
+              3185621.0
+            ],
+            [
+              157954.22,
+              3185620.88
+            ],
+            [
+              157954.3,
+              3185617.77
+            ],
+            [
+              157949.38,
+              3185617.66
+            ],
+            [
+              157946.14,
+              3185614.63
+            ],
+            [
+              157943.98,
+              3185608.42
+            ],
+            [
+              157943.61,
+              3185602.82
+            ],
+            [
+              157952.25,
+              3185602.25
+            ],
+            [
+              157949.85,
+              3185600.37
+            ],
+            [
+              157951.12,
+              3185598.78
+            ],
+            [
+              157947.06,
+              3185595.59
+            ],
+            [
+              157944.54,
+              3185593.6
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "A block",
+      "label": "A block",
+      "x_m": 157901.59,
+      "y_m": 3185668.89,
+      "area_m2": 1087.0,
+      "polygons": [
+        [
+          [
+            [
+              157878.09,
+              3185675.58
+            ],
+            [
+              157904.94,
+              3185644.8
+            ],
+            [
+              157925.09,
+              3185662.2
+            ],
+            [
+              157898.23,
+              3185692.97
+            ],
+            [
+              157885.39,
+              3185681.88
+            ],
+            [
+              157878.09,
+              3185675.58
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "big treat",
+      "label": "big treat",
+      "x_m": 158048.16,
+      "y_m": 3185497.02,
+      "area_m2": 8.5,
+      "polygons": [
+        [
+          [
+            [
+              158046.09,
+              3185497.03
+            ],
+            [
+              158047.98,
+              3185494.97
+            ],
+            [
+              158050.22,
+              3185497.02
+            ],
+            [
+              158048.32,
+              3185499.07
+            ],
+            [
+              158046.09,
+              3185497.03
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "amul",
+      "label": "amul",
+      "x_m": 158055.22,
+      "y_m": 3185599.14,
+      "area_m2": 25.4,
+      "polygons": [
+        [
+          [
+            [
+              158051.66,
+              3185599.42
+            ],
+            [
+              158054.97,
+              3185595.6
+            ],
+            [
+              158058.78,
+              3185598.85
+            ],
+            [
+              158055.48,
+              3185602.67
+            ],
+            [
+              158051.66,
+              3185599.42
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "H-Block",
+      "label": "H-Block",
+      "x_m": 157973.12,
+      "y_m": 3185631.27,
+      "area_m2": 733.3,
+      "polygons": [
+        [
+          [
+            [
+              157948.59,
+              3185647.33
+            ],
+            [
+              157988.4,
+              3185606.31
+            ],
+            [
+              157997.65,
+              3185615.2
+            ],
+            [
+              157957.85,
+              3185656.22
+            ],
+            [
+              157948.59,
+              3185647.33
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "IC",
+      "label": "IC",
+      "x_m": 157938.57,
+      "y_m": 3185643.84,
+      "area_m2": 682.7,
+      "polygons": [
+        [
+          [
+            [
+              157919.18,
+              3185654.43
+            ],
+            [
+              157938.23,
+              3185633.26
+            ],
+            [
+              157951.4,
+              3185619.7
+            ],
+            [
+              157963.56,
+              3185629.27
+            ],
+            [
+              157928.69,
+              3185662.89
+            ],
+            [
+              157919.18,
+              3185654.43
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Admin",
+      "label": "Admin",
+      "x_m": 157920.07,
+      "y_m": 3185683.79,
+      "area_m2": 1069.3,
+      "polygons": [
+        [
+          [
+            [
+              157898.92,
+              3185693.24
+            ],
+            [
+              157917.13,
+              3185674.34
+            ],
+            [
+              157945.61,
+              3185647.82
+            ],
+            [
+              157955.67,
+              3185659.02
+            ],
+            [
+              157912.35,
+              3185704.59
+            ],
+            [
+              157898.92,
+              3185693.24
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "surrounding_buildings": [
+    {
+      "name": null,
+      "label": "Building",
+      "x_m": 157736.46,
+      "y_m": 3185582.68,
+      "area_m2": 5223.0,
+      "polygons": [
+        [
+          [
+            [
+              157695.91,
+              3185600.3
+            ],
+            [
+              157802.36,
+              3185523.37
+            ],
+            [
+              157813.44,
+              3185538.56
+            ],
+            [
+              157798.5,
+              3185549.36
+            ],
+            [
+              157817.62,
+              3185575.55
+            ],
+            [
+              157804.55,
+              3185584.99
+            ],
+            [
+              157785.53,
+              3185558.93
+            ],
+            [
+              157769.04,
+              3185570.84
+            ],
+            [
+              157788.44,
+              3185597.42
+            ],
+            [
+              157775.22,
+              3185606.96
+            ],
+            [
+              157755.82,
+              3185580.37
+            ],
+            [
+              157746.16,
+              3185587.35
+            ],
+            [
+              157749.74,
+              3185592.25
+            ],
+            [
+              157754.98,
+              3185588.46
+            ],
+            [
+              157771.45,
+              3185611.03
+            ],
+            [
+              157747.49,
+              3185628.34
+            ],
+            [
+              157734.37,
+              3185610.35
+            ],
+            [
+              157720.3,
+              3185620.52
+            ],
+            [
+              157722.52,
+              3185623.57
+            ],
+            [
+              157729.78,
+              3185618.31
+            ],
+            [
+              157732.67,
+              3185622.29
+            ],
+            [
+              157729.37,
+              3185624.68
+            ],
+            [
+              157733.7,
+              3185630.62
+            ],
+            [
+              157736.19,
+              3185628.83
+            ],
+            [
+              157740.01,
+              3185634.05
+            ],
+            [
+              157734.65,
+              3185637.92
+            ],
+            [
+              157736.1,
+              3185639.89
+            ],
+            [
+              157730.65,
+              3185643.83
+            ],
+            [
+              157729.3,
+              3185641.97
+            ],
+            [
+              157725.22,
+              3185644.92
+            ],
+            [
+              157721.93,
+              3185640.41
+            ],
+            [
+              157723.51,
+              3185639.27
+            ],
+            [
+              157718.52,
+              3185632.42
+            ],
+            [
+              157716.19,
+              3185634.1
+            ],
+            [
+              157703.5,
+              3185616.71
+            ],
+            [
+              157706.37,
+              3185614.63
+            ],
+            [
+              157695.91,
+              3185600.3
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": null,
+      "label": "Building",
+      "x_m": 157791.05,
+      "y_m": 3185975.62,
+      "area_m2": 443.3,
+      "polygons": [
+        [
+          [
+            [
+              157794.77,
+              3185990.38
+            ],
+            [
+              157775.8,
+              3185974.73
+            ],
+            [
+              157787.34,
+              3185960.88
+            ],
+            [
+              157806.31,
+              3185976.52
+            ],
+            [
+              157794.77,
+              3185990.38
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "components": [
+    [
+      "n_158130.53_3185510.63",
+      "n_158110.54_3185529.36",
+      "n_158161.90_3185570.47",
+      "n_157984.08_3185639.37",
+      "n_158094.80_3185554.36",
+      "n_158128.83_3185539.65",
+      "n_158014.36_3185526.44",
+      "n_158120.34_3185560.03",
+      "n_158025.49_3185596.21",
+      "n_158118.84_3185552.93",
+      "n_157994.47_3185573.97",
+      "n_157887.97_3185657.73",
+      "n_158004.96_3185536.08",
+      "n_158086.66_3185559.40",
+      "n_158034.45_3185586.43",
+      "n_158048.39_3185600.26",
+      "n_158066.27_3185470.65",
+      "n_157883.37_3185699.12",
+      "n_157836.69_3185721.56",
+      "n_158025.03_3185537.26",
+      "n_158099.79_3185539.91",
+      "n_158101.57_3185555.50",
+      "n_157942.06_3185682.96",
+      "n_158109.55_3185567.92",
+      "n_158144.15_3185551.64",
+      "n_157940.77_3185602.20",
+      "n_158047.45_3185559.97",
+      "n_157798.65_3185762.08",
+      "n_158167.14_3185581.14",
+      "n_157888.80_3185696.09",
+      "n_157995.56_3185545.72",
+      "n_158060.14_3185622.24",
+      "n_158137.08_3185550.72",
+      "n_158165.54_3185575.29",
+      "n_158111.92_3185510.92",
+      "n_157928.05_3185697.50",
+      "n_157812.00_3185777.64",
+      "n_158093.61_3185561.02",
+      "n_158167.73_3185623.45",
+      "n_158168.03_3185644.60",
+      "n_158051.19_3185594.14",
+      "n_157999.57_3185548.83",
+      "n_158012.10_3185610.30",
+      "n_158052.73_3185592.33",
+      "n_158075.16_3185537.35",
+      "n_158118.98_3185523.43",
+      "n_157885.31_3185691.06",
+      "n_157825.28_3185762.72",
+      "n_158089.04_3185550.46",
+      "n_158038.39_3185503.17",
+      "n_157880.90_3185686.83",
+      "n_157914.04_3185712.03",
+      "n_158026.11_3185514.25",
+      "n_158105.51_3185509.23",
+      "n_158146.08_3185549.04",
+      "n_157865.15_3185717.96",
+      "n_157862.04_3185694.54",
+      "n_157998.09_3185624.83",
+      "n_157874.72_3185681.03",
+      "n_157970.08_3185653.90",
+      "n_158112.64_3185486.73",
+      "n_158037.92_3185545.60",
+      "n_158118.04_3185516.24",
+      "n_158046.79_3185510.57",
+      "n_158060.28_3185598.49",
+      "n_158099.31_3185508.66",
+      "n_158167.43_3185602.30",
+      "n_157874.77_3185671.62",
+      "n_158057.66_3185586.55",
+      "n_158092.24_3185577.71",
+      "n_158116.88_3185579.26",
+      "n_157980.74_3185560.92",
+      "n_157849.37_3185708.05",
+      "n_157878.48_3185703.07",
+      "n_158079.72_3185557.77",
+      "n_158035.71_3185548.08",
+      "n_158052.33_3185486.91",
+      "n_158037.57_3185583.02",
+      "n_157784.51_3185773.93",
+      "n_158053.14_3185626.39",
+      "n_158108.53_3185554.99",
+      "n_158065.84_3185523.21",
+      "n_158099.19_3185565.41",
+      "n_158021.91_3185600.08",
+      "n_158067.47_3185568.95",
+      "n_158040.97_3185609.72",
+      "n_157796.86_3185790.60",
+      "n_158093.61_3185513.75",
+      "n_158008.19_3185587.02",
+      "n_157927.57_3185616.09",
+      "n_158120.72_3185565.65",
+      "n_157901.17_3185643.85",
+      "n_157967.34_3185574.60",
+      "n_158113.76_3185593.03",
+      "n_157811.33_3185748.57",
+      "n_157908.79_3185711.85",
+      "n_158113.31_3185560.74",
+      "n_158049.39_3185507.83",
+      "n_157914.37_3185629.97",
+      "n_158062.82_3185525.70",
+      "n_158122.10_3185498.70",
+      "n_157954.04_3185588.39",
+      "n_158042.71_3185506.70",
+      "n_158087.49_3185549.00",
+      "n_158115.45_3185554.24",
+      "n_157851.85_3185732.86",
+      "n_158005.43_3185604.05",
+      "n_158102.40_3185569.33",
+      "n_158056.45_3185623.24",
+      "n_157956.07_3185668.43",
+      "n_158073.94_3185563.77",
+      "n_157838.56_3185747.79",
+      "n_158059.19_3185571.86",
+      "n_158028.80_3185580.56",
+      "n_157885.39_3185681.88",
+      "n_157824.01_3185735.07",
+      "n_158043.58_3185606.62"
+    ],
+    [
+      "n_157949.19_3185745.99",
+      "n_157914.96_3185780.47",
+      "n_157924.55_3185768.22",
+      "n_157936.87_3185757.10"
+    ],
+    [
+      "n_158064.74_3185752.43",
+      "n_158051.94_3185764.13",
+      "n_158090.33_3185729.05",
+      "n_158077.54_3185740.74"
+    ]
+  ]
+}
